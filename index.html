@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#040406" />
+  <title>VOY MAGAZINE — Voice of the Year (2026) | By 1FMStudio</title>
+  <meta name="description" content="Published by 1FMStudio (@1FMStudio). Florida World Muzik Tour's official Voice of the Year 2026 survey, VOY Vol. 1 curated mixtape, and Aquarian Age New Moon edition." />
+  <link rel="icon" type="image/svg+xml" href="assets/mic-favicon.svg" />
+  <link rel="alternate icon" type="image/png" href="assets/1fmstudio-logo-transparent.png" />
+  <link rel="apple-touch-icon" href="assets/mic-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <!-- Floating Frosted-Glass Pill Navbar -->
+  <header class="top-nav-wrap">
+    <nav class="top-nav-pill" aria-label="Primary navigation">
+      <a href="#top" class="nav-brand" aria-label="VOY MAGAZINE by 1FMStudio home">
+        <img
+          src="assets/1fmstudio-logo-transparent.png"
+          alt="Transparent-background circular gold ONE FM STUDIO FLORIDA MUSIC seal featuring a minimalist number 1 with broadcast signal waves."
+          width="42"
+          height="42"
+        />
+      </a>
+      <a
+        href="https://x.com/1FMStudio"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-x-pill"
+      >
+        <span>Follow @1FMStudio on X</span>
+        <span class="nav-arrow" aria-hidden="true">→</span>
+      </a>
+      <button
+        type="button"
+        class="nav-menu-btn"
+        id="menuToggle"
+        aria-expanded="false"
+        aria-controls="navDrawer"
+        aria-label="Open section menu"
+      >
+        <span class="menu-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+
+    <!-- Top-Level Tab Switcher: VOY MAGAZINE / FLORIDA WORLD MUZIK TOUR -->
+    <div class="site-tabbar" role="tablist" aria-label="Site tabs">
+      <button type="button" class="site-tab is-active" role="tab" id="tab-voy" aria-controls="view-voy" aria-selected="true" data-tab="voy">
+        <span>VOY MAGAZINE</span>
+      </button>
+      <button type="button" class="site-tab" role="tab" id="tab-tour" aria-controls="view-tour" aria-selected="false" tabindex="-1" data-tab="tour">
+        <svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="micGradTab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E6C4"/><stop offset="0.55" stop-color="#E5A93B"/><stop offset="1" stop-color="#C08A24"/></linearGradient></defs><rect x="8.2" y="1.8" width="7.6" height="11.6" rx="3.8" fill="url(#micGradTab)"/><path d="M5.6 10.6a6.4 6.4 0 0 0 12.8 0" fill="none" stroke="url(#micGradTab)" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17v3.4M8.4 20.8h7.2" fill="none" stroke="url(#micGradTab)" stroke-width="1.7" stroke-linecap="round"/></svg>
+        <span>FLORIDA WORLD MUZIK TOUR</span>
+      </button>
+    </div>
+
+    <!-- Glassmorphic Section Jump Drawer -->
+    <div class="nav-drawer" id="navDrawer" hidden>
+      <div class="nav-drawer-inner">
+        <p class="drawer-eyebrow">TABS · BY 1FMSTUDIO</p>
+        <div class="drawer-tabs" role="tablist" aria-label="Site tabs">
+          <button type="button" class="drawer-tab is-active" role="tab" id="drawerTabVoy" aria-controls="view-voy" aria-selected="true" data-tab="voy" data-close-drawer>
+            <span>VOY MAGAZINE</span>
+            <small>Voice of the Year Survey &amp; Nominees</small>
+          </button>
+          <button type="button" class="drawer-tab" role="tab" id="drawerTabTour" aria-controls="view-tour" aria-selected="false" data-tab="tour" data-close-drawer>
+            <span><svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="micGradDrawer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E6C4"/><stop offset="0.55" stop-color="#E5A93B"/><stop offset="1" stop-color="#C08A24"/></linearGradient></defs><rect x="8.2" y="1.8" width="7.6" height="11.6" rx="3.8" fill="url(#micGradDrawer)"/><path d="M5.6 10.6a6.4 6.4 0 0 0 12.8 0" fill="none" stroke="url(#micGradDrawer)" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17v3.4M8.4 20.8h7.2" fill="none" stroke="url(#micGradDrawer)" stroke-width="1.7" stroke-linecap="round"/></svg> FLORIDA WORLD MUZIK TOUR</span>
+            <small>Mission · Documentary · Mixtape · New Moon · NIL Fund</small>
+          </button>
+        </div>
+        <p class="drawer-eyebrow drawer-eyebrow-sections" id="drawerSectionsLabel">VOY MAGAZINE SECTIONS</p>
+        <ul class="drawer-links" data-drawer-for="voy">
+          <li><a href="#survey" data-close-drawer><span>00</span> Voice of the Year Survey</a></li>
+          <li><a href="#pillars" data-close-drawer><span>01</span> Editorial Pillars</a></li>
+          <li><a href="#nominees" data-close-drawer><span>02</span> 2026 Nominee Slate</a></li>
+          <li><a href="#mixtape" data-close-drawer><span>03</span> Vol. 1 Mixtape</a></li>
+          <li><a href="#new-moon" data-close-drawer><span>04</span> Aquarian New Moon Horoscope</a></li>
+          <li><a href="#survey-guide" data-close-drawer><span>05</span> Reader Survey Guide</a></li>
+          <li><a href="#guardrails" data-close-drawer><span>06</span> Guardrails &amp; NIL Policy</a></li>
+        </ul>
+        <ul class="drawer-links" data-drawer-for="tour" hidden>
+          <li><a href="#tour-mission" data-close-drawer><span>01</span> Tour Mission</a></li>
+          <li><a href="#tour-documentary" data-close-drawer><span>02</span> What Is Florida Music? Documentary</a></li>
+          <li><a href="#tour-mixtape" data-close-drawer><span>03</span> VOY MAGAZINE Vol. 1 Mixtape</a></li>
+          <li><a href="#tour-new-moon" data-close-drawer><span>04</span> Aquarian Age New Moon Schedule</a></li>
+          <li><a href="#tour-nil-fund" data-close-drawer><span>05</span> Permission-First NIL Artist Fund</a></li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main id="view-voy" class="tab-view" role="tabpanel" aria-labelledby="tab-voy" tabindex="-1">
+    <!-- 1. Dark 3D Golden Eclipse Hero Stage -->
+    <section class="hero-stage" aria-label="VOY MAGAZINE Hero">
+      <canvas id="eclipseCanvas" class="eclipse-canvas" aria-hidden="true"></canvas>
+
+      <!-- Subtle Orbiting 3D Depth-Blurred Glass Cards -->
+      <div class="orbit-layer" aria-hidden="true">
+        <div class="orbit-card orbit-card-1" data-parallax="18">
+          <span class="orbit-tag">01</span>
+          <span class="orbit-title">Florida Hustle</span>
+        </div>
+        <div class="orbit-card orbit-card-2" data-parallax="-22">
+          <span class="orbit-tag">VOL. 1</span>
+          <span class="orbit-title">Mixtape Vol. 1</span>
+        </div>
+        <div class="orbit-card orbit-card-3" data-parallax="14">
+          <span class="orbit-tag">17° AQUARIUS</span>
+          <span class="orbit-title">New Moon</span>
+        </div>
+        <div class="orbit-card orbit-card-4" data-parallax="-16">
+          <span class="orbit-tag">PUBLISHER</span>
+          <span class="orbit-title">1FMStudio</span>
+        </div>
+      </div>
+
+      <div class="hero-inner">
+        <h1 class="hero-split-title">
+          <span class="hero-title-left">VOY<br />MAGAZINE</span>
+          <span class="hero-title-right">Voice of the<br />Year <span class="paren">(</span>2026<span class="paren">)</span></span>
+        </h1>
+
+        <div class="hero-bottom-row">
+          <div class="hero-intro-card glass-card">
+            <p class="hero-intro-lead">
+              Published by <strong>1FMStudio</strong> (<a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer">@1FMStudio</a>). Florida World Muzik Tour's official Voice of the Year survey, curated mixtape, and Aquarian Age New Moon edition.
+            </p>
+            <p class="hero-intro-sub">Let us show you around.</p>
+          </div>
+
+          <a href="#survey" class="scroll-down-btn" aria-label="Scroll down to Voice of the Year Survey">
+            <span aria-hidden="true">↓</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Official Voice of the Year Survey (Netlify Forms) -->
+    <section id="survey" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">OFFICIAL BALLOT · UNDER 30 SECONDS</span>
+          <h2 class="section-title">Voice of the Year Survey</h2>
+          <p class="section-lead">
+            Nominate your favorite Florida voices and shape the next 1FMStudio spotlight. If your pick isn't listed, choose <strong>Other nominee (write-in below)</strong> and add any Florida artist or mixtape track in Question 4.
+          </p>
+        </div>
+
+        <div class="glass-panel survey-panel">
+          <form
+            id="voySurveyForm"
+            name="voy-survey"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+          >
+            <input type="hidden" name="form-name" value="voy-survey" />
+            <input type="hidden" name="subject" value="VOY MAGAZINE Survey Vote (%{submissionId})" />
+            <p class="sr-honeypot" aria-hidden="true">
+              <label>Don't fill this out if you're human: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+            </p>
+
+            <!-- Question 1 -->
+            <fieldset class="survey-fieldset">
+              <legend class="survey-legend">
+                <span class="q-num">01</span> Who is your Florida Voice of the Year? <span class="req-badge">Required</span>
+              </legend>
+              <div class="radio-grid">
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Kodak Black" required />
+                  <span class="radio-label">Kodak Black</span>
+                  <span class="radio-meta">Pompano Beach · Flagship</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Luh Tyler" />
+                  <span class="radio-label">Luh Tyler</span>
+                  <span class="radio-meta">Tallahassee · Next-Gen</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="City Girls" />
+                  <span class="radio-label">City Girls</span>
+                  <span class="radio-meta">Miami · Female Voices</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Trina" />
+                  <span class="radio-label">Trina</span>
+                  <span class="radio-meta">Miami · Female Legacy</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Yung Miami" />
+                  <span class="radio-label">Yung Miami</span>
+                  <span class="radio-meta">Miami · Solo Breakout</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Rick Ross & Ace Hood" />
+                  <span class="radio-label">Rick Ross &amp; Ace Hood</span>
+                  <span class="radio-meta">Miami &amp; Port St. Lucie</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Quelle Rox" />
+                  <span class="radio-label">Quelle Rox</span>
+                  <span class="radio-meta">Bilingual Indie-Soul</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Lil Jerry & K1" />
+                  <span class="radio-label">Lil Jerry &amp; K1</span>
+                  <span class="radio-meta">Hialeah &amp; Carol City</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="South Florida Reggae & Caribbean Lineage" />
+                  <span class="radio-label">South Florida Reggae &amp; Caribbean Lineage</span>
+                  <span class="radio-meta">Broward &amp; South FL</span>
+                </label>
+                <label class="radio-card radio-card-other">
+                  <input type="radio" name="voice_of_the_year" value="Other nominee (write-in below)" />
+                  <span class="radio-label">Other nominee (write-in below)</span>
+                  <span class="radio-meta">Add any Florida artist in Q4</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Question 2 -->
+            <fieldset class="survey-fieldset">
+              <legend class="survey-legend">
+                <span class="q-num">02</span> Which Florida sound lane should we cover next? <span class="req-badge">Required</span>
+              </legend>
+              <div class="lane-grid">
+                <label class="lane-pill">
+                  <input type="radio" name="next_florida_sound" value="Florida Hip-Hop & Hustle" required />
+                  <span>Florida Hip-Hop &amp; Hustle</span>
+                </label>
+                <label class="lane-pill">
+                  <input type="radio" name="next_florida_sound" value="Female Voices & Miami Energy" />
+                  <span>Female Voices &amp; Miami Energy</span>
+                </label>
+                <label class="lane-pill">
+                  <input type="radio" name="next_florida_sound" value="Next-Gen / Young Florida Rap" />
+                  <span>Next-Gen / Young Florida Rap</span>
+                </label>
+                <label class="lane-pill">
+                  <input type="radio" name="next_florida_sound" value="Reggae & Caribbean Roots" />
+                  <span>Reggae &amp; Caribbean Roots</span>
+                </label>
+                <label class="lane-pill">
+                  <input type="radio" name="next_florida_sound" value="Bilingual / Latin & Indie-Soul" />
+                  <span>Bilingual / Latin &amp; Indie-Soul</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- Question 3 -->
+            <div class="survey-field">
+              <label for="floridaCity" class="survey-legend">
+                <span class="q-num">03</span> Which Florida city or neighborhood needs more shine? <span class="opt-badge">Optional</span>
+              </label>
+              <input
+                type="text"
+                id="floridaCity"
+                name="florida_city"
+                class="glass-input"
+                placeholder="e.g., Pompano Beach, Carol City, Tallahassee, Orlando, Tampa, Broward..."
+                maxlength="120"
+              />
+            </div>
+
+            <!-- Question 4 -->
+            <div class="survey-field">
+              <label for="writeInTrack" class="survey-legend">
+                <span class="q-num">04</span> Write-in artist / mixtape track &amp; why their music hits <span class="opt-badge">Optional</span>
+              </label>
+              <textarea
+                id="writeInTrack"
+                name="write_in_and_mixtape"
+                class="glass-input glass-textarea"
+                rows="3"
+                placeholder="Share a write-in Florida artist, a track for VOY Vol. 1 Mixtape, and what makes their delivery, lyrics, or vibe stand out..."
+                maxlength="600"
+              ></textarea>
+            </div>
+
+            <div class="survey-actions">
+              <button type="submit" class="gold-cta-btn" id="surveySubmitBtn">
+                <span>Submit Your VOY Ballot</span>
+                <span aria-hidden="true">→</span>
+              </button>
+              <p class="survey-footnote">Music-first voting · No login required · Tallied weekly by 1FMStudio.</p>
+            </div>
+
+            <div id="surveyError" class="survey-alert survey-alert-error" role="alert" hidden></div>
+          </form>
+
+          <!-- Inline Frosted-Glass Confirmation -->
+          <div id="surveyConfirm" class="survey-confirm" role="status" aria-live="polite" hidden>
+            <div class="confirm-orb" aria-hidden="true">✦</div>
+            <h3>Your VOY MAGAZINE Vote Is Locked In</h3>
+            <p id="confirmSummary">
+              Thank you for voting in Florida World Muzik Tour's 2026 Voice of the Year survey.
+            </p>
+            <div class="confirm-actions">
+              <a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer" class="gold-cta-btn">
+                <span>Join the X Poll on @1FMStudio</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <button type="button" class="ghost-btn" id="voteAgainBtn">Submit Another Write-In</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Numbered Editorial Pillars (01 / 02 / 03) -->
+    <section id="pillars" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">WHAT VOY MAGAZINE COVERS</span>
+          <h2 class="section-title">Three Pillars of the Tour</h2>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Florida Hustle &amp; Culture</h3>
+            <p>
+              Editorial picks celebrating the music, lyrics, and cultural impact behind Florida's hustle—records that tell how you came up, what you care about, and how you persevered through hard times.
+            </p>
+          </article>
+
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Female &amp; Next-Gen Voices</h3>
+            <p>
+              Spotlighting commanding female voices—City Girls, Trina, Yung Miami, and Quelle Rox—alongside the effortless next wave led by Luh Tyler, Lil Jerry &amp; K1.
+            </p>
+          </article>
+
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>VOY Vol. 1 Mixtape &amp; Aquarian New Moon</h3>
+            <p>
+              A four-sided curated mixtape companion paired with the Aquarian Age New Moon astrology and creator horoscope for independent Florida artists and listeners.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Interactive Filterable 2026 Nominee Slate -->
+    <section id="nominees" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">EDITORIAL OPINIONS &amp; NOMINATIONS</span>
+          <h2 class="section-title">2026 Official Nominee Slate</h2>
+          <p class="section-lead">
+            Every spotlight below is strictly 1FMStudio's editorial opinion focused on music, delivery, lyrics, and cultural impact. Filter by lane or tap any voice to select them in the survey.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter nominees by lane">
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (9)</button>
+          <button type="button" class="filter-pill" data-filter="female" aria-pressed="false">Female Voices (4)</button>
+          <button type="button" class="filter-pill" data-filter="flagship" aria-pressed="false">Flagship (2)</button>
+          <button type="button" class="filter-pill" data-filter="young" aria-pressed="false">Young &amp; Indie (2)</button>
+          <button type="button" class="filter-pill" data-filter="expansion" aria-pressed="false">Expansion (1)</button>
+          <button type="button" class="filter-pill" data-filter="reggae" aria-pressed="false">Reggae (1)</button>
+        </div>
+
+        <div class="nominees-grid" id="nomineesGrid">
+          <article class="glass-card nominee-card" data-categories="flagship">
+            <div class="nominee-top">
+              <span class="honor-badge">Artist of the Year Nominee</span>
+              <span class="roots-tag">Pompano Beach, FL</span>
+            </div>
+            <h3>Kodak Black</h3>
+            <p class="nominee-lane">Florida Hip-Hop</p>
+            <p class="nominee-copy">
+              In our view, Kodak Black's music captures the sound of hustling and refusing to fold. His cadence and phrasing carry a raw honesty that turns a local story into a Florida anthem.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Kodak Black">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="female">
+            <div class="nominee-top">
+              <span class="honor-badge">Female Voices of the Year Nominee</span>
+              <span class="roots-tag">Miami, FL</span>
+            </div>
+            <h3>City Girls</h3>
+            <p class="nominee-lane">Female Florida Hip-Hop</p>
+            <p class="nominee-copy">
+              Bringing unapologetic Miami energy and chant-ready hooks straight from South Florida to mainstream hip-hop, City Girls stamped a bold female blueprint onto modern Florida rap.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="City Girls">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="female">
+            <div class="nominee-top">
+              <span class="honor-badge">Female Voices Legacy Nominee</span>
+              <span class="roots-tag">Miami, FL</span>
+            </div>
+            <h3>Trina</h3>
+            <p class="nominee-lane">Female Florida Hip-Hop Icon</p>
+            <p class="nominee-copy">
+              Trina's commanding delivery, confident lyrics, and unmistakable flow made her a defining voice in South Florida hip-hop. In our view, her music helped establish a lasting blueprint for generations of Florida artists.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Trina">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="female">
+            <div class="nominee-top">
+              <span class="honor-badge">Solo Voice of 2026</span>
+              <span class="roots-tag">Miami, FL</span>
+            </div>
+            <h3>Yung Miami</h3>
+            <p class="nominee-lane">Solo Rap Breakout</p>
+            <p class="nominee-copy">
+              Closing out 2026 with Billboard staff naming <em>Spend Dat</em> the top rap song of the year, Yung Miami turned South Florida charisma into a solo headline moment.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Yung Miami">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="young">
+            <div class="nominee-top">
+              <span class="honor-badge">Young Artist of the Year Pick</span>
+              <span class="roots-tag">Tallahassee, FL</span>
+            </div>
+            <h3>Luh Tyler</h3>
+            <p class="nominee-lane">Next-Gen Florida Rap</p>
+            <p class="nominee-copy">
+              Across <em>Florida Boy</em> (2025) and <em>OTM$</em> (December 2026), Luh Tyler brings an effortless, cool-headed delivery that we think shows how the young Florida sound can travel nationwide without forcing it.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Luh Tyler">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="flagship">
+            <div class="nominee-top">
+              <span class="honor-badge">Culture Standard-Bearers</span>
+              <span class="roots-tag">Miami &amp; Port St. Lucie, FL</span>
+            </div>
+            <h3>Rick Ross &amp; Ace Hood</h3>
+            <p class="nominee-lane">Personal Hustle &amp; Blueprint</p>
+            <p class="nominee-copy">
+              Both artists rap about business, but the business is deeply personal—their own come-up, their own tastes, and their own ambition put straight into the music. That willingness to be honest about what you want is the backbone of Florida culture.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Rick Ross & Ace Hood">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="female expansion">
+            <div class="nominee-top">
+              <span class="honor-badge">Diversity &amp; Expansion Pick</span>
+              <span class="roots-tag">Florida Roots · PR-Cuban</span>
+            </div>
+            <h3>Quelle Rox</h3>
+            <p class="nominee-lane">Bilingual Indie-Soul &amp; Latin Pop</p>
+            <p class="nominee-copy">
+              Featured in Billboard's <em>On the Radar Latin</em> in 2026, Quelle Rox glides naturally between English and Spanish with warm indie-soul textures—a reminder that Florida music stretches far beyond one genre.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Quelle Rox">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="young">
+            <div class="nominee-top">
+              <span class="honor-badge">Independent Grind Spotlight</span>
+              <span class="roots-tag">Hialeah &amp; Carol City, FL</span>
+            </div>
+            <h3>Lil Jerry &amp; K1</h3>
+            <p class="nominee-lane">Independent Street Rap</p>
+            <p class="nominee-copy">
+              Lil Jerry blends Hialeah street rap with melodic writing, while Carol City's K1 stays rooted in independent grind with no shortcuts. Together they represent the neighborhood hustle feeding Florida's next wave.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Lil Jerry & K1">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" data-categories="reggae">
+            <div class="nominee-top">
+              <span class="honor-badge">Foundation &amp; Vibration</span>
+              <span class="roots-tag">Broward &amp; South Florida</span>
+            </div>
+            <h3>South Florida Reggae &amp; Caribbean Lineage</h3>
+            <p class="nominee-lane">Reggae, Dancehall &amp; Dub</p>
+            <p class="nominee-copy">
+              From Broward's Reggae Genealogy celebration to Reggae Rise Up Florida, Jamaican and Caribbean rhythm sits inside Florida's DNA—shaping the basslines, vocal pockets, and community energy across the entire state.
+            </p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="South Florida Reggae & Caribbean Lineage">Select in Survey ↑</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Infinite ✦ Marquee Strip -->
+    <div class="marquee-band" aria-label="VOY MAGAZINE highlights ticker">
+      <div class="marquee-track">
+        <span>VOY MAGAZINE ✦ 1FMStudio ✦ Florida World Muzik Tour ✦ Voice of the Year ✦ Mixtape Vol. 1 ✦ Aquarian Age New Moon ✦</span>
+        <span aria-hidden="true">VOY MAGAZINE ✦ 1FMStudio ✦ Florida World Muzik Tour ✦ Voice of the Year ✦ Mixtape Vol. 1 ✦ Aquarian Age New Moon ✦</span>
+        <span aria-hidden="true">VOY MAGAZINE ✦ 1FMStudio ✦ Florida World Muzik Tour ✦ Voice of the Year ✦ Mixtape Vol. 1 ✦ Aquarian Age New Moon ✦</span>
+      </div>
+    </div>
+
+    <!-- 6. VOY MAGAZINE Vol. 1 Mixtape -->
+    <section id="mixtape" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">CURATED COMPANION · VOL. 1</span>
+          <h2 class="section-title">VOY MAGAZINE Vol. 1 Mixtape</h2>
+          <p class="section-lead">
+            <em>Florida Hustle &amp; Aquarian Frequency</em> — 1FMStudio's four-sided mixtape companion curated to pair with the 2026 Voice of the Year survey.
+          </p>
+        </div>
+
+        <div class="mixtape-grid">
+          <article class="glass-card tape-card">
+            <div class="tape-head">
+              <span class="tape-side">SIDE A</span>
+              <span class="tape-theme">Florida Hustle &amp; Flagship</span>
+            </div>
+            <h3>Kodak Black · Rick Ross &amp; Ace Hood</h3>
+            <p>Opening energy built on confident delivery, lyrical honesty, and the Florida hustle.</p>
+          </article>
+
+          <article class="glass-card tape-card">
+            <div class="tape-head">
+              <span class="tape-side">SIDE B</span>
+              <span class="tape-theme">Female Voices &amp; Miami Energy</span>
+            </div>
+            <h3>City Girls · Trina · Yung Miami</h3>
+            <p>Bold Miami flows, chant-ready hooks, and commanding female voices from South Florida.</p>
+          </article>
+
+          <article class="glass-card tape-card">
+            <div class="tape-head">
+              <span class="tape-side">SIDE C</span>
+              <span class="tape-theme">Next-Gen &amp; Indie Grind</span>
+            </div>
+            <h3>Luh Tyler · Lil Jerry &amp; K1</h3>
+            <p>Fresh cadences, melodic writing, and independent Florida sounds carrying the next wave.</p>
+          </article>
+
+          <article class="glass-card tape-card">
+            <div class="tape-head">
+              <span class="tape-side">SIDE D</span>
+              <span class="tape-theme">Reggae Roots &amp; Bilingual Expansion</span>
+            </div>
+            <h3>South Florida Reggae · Quelle Rox</h3>
+            <p>Caribbean rhythms and bilingual indie-soul that carry the mixtape across borders.</p>
+          </article>
+        </div>
+
+        <div class="mixtape-notes">
+          <div class="glass-card note-card">
+            <h4>Reader Track Nomination</h4>
+            <p>
+              Add a track title to your <a href="#survey">survey write-in (Question 4)</a>, or reply to
+              <a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer">@1FMStudio on X</a>
+              with the song you want on the next VOY MAGAZINE mixtape.
+            </p>
+          </div>
+          <div class="glass-card note-card">
+            <h4>Permission-First Audio &amp; NIL Note</h4>
+            <p>
+              1FMStudio only embeds official streaming links or artist-approved audio drops—never unauthorized uploads or unapproved name, image, or likeness (NIL).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. New Moon Astrology & Horoscope in the Aquarian Age -->
+    <section id="new-moon" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">AQUARIAN AGE FREQUENCY · CELESTIAL EDITION</span>
+          <h2 class="section-title">New Moon Astrology &amp; Horoscope</h2>
+          <p class="section-lead">
+            In astrology, a New Moon marks the dark-sky reset where the Sun and Moon meet at the same degree—the cycle's seed-planting window for new music, launches, and intentions.
+          </p>
+        </div>
+
+        <div class="moon-dates-grid">
+          <div class="glass-card moon-date-card">
+            <span class="moon-label">NEXT NEW MOON · 17° CAPRICORN</span>
+            <h3>Thursday, January 7, 2027</h3>
+            <p class="moon-time">3:24 PM ET</p>
+            <p class="moon-desc">Lays the business foundation: catalog, publishing splits, release calendar, and real-world hustle.</p>
+          </div>
+
+          <div class="glass-card moon-date-card moon-date-featured">
+            <span class="moon-label">AQUARIUS NEW MOON · ANNULAR SOLAR ECLIPSE</span>
+            <h3>Saturday, February 6, 2027</h3>
+            <p class="moon-time">10:56 AM ET · 17° Aquarius</p>
+            <p class="moon-desc">Amplifies the signal: decentralized media, independent ownership, community energy, and borderless sound.</p>
+          </div>
+        </div>
+
+        <div class="glass-panel moon-meaning-panel">
+          <h3>The Meaning of the New Moon in the Aquarian Age</h3>
+          <p>
+            Through the lens of the Aquarian Age, each New Moon carries an air-sign frequency: ideas, communication, and community. For Florida music, it invites artists to use decentralized media, build as independent creators, and create direct-to-listener ecosystems where songs move from the studio to the people who love them without old gatekeepers.
+          </p>
+          <blockquote class="moon-quote">
+            "The Capricorn New Moon lays the business foundation; the February 6 Aquarius New Moon eclipse amplifies the signal. Build the structure first, then broadcast it to the world."
+            <cite>— 1FMStudio New Moon Note</cite>
+          </blockquote>
+        </div>
+
+        <div class="horoscope-grid">
+          <article class="glass-card element-card">
+            <div class="element-head">
+              <span class="element-badge">AIR</span>
+              <span class="element-signs">Aquarius · Gemini · Libra</span>
+            </div>
+            <p>
+              Your natural Aquarian Age window. Pitch bold collaborations, test new broadcast formats, and let your most original ideas lead instead of chasing trends.
+            </p>
+          </article>
+
+          <article class="glass-card element-card">
+            <div class="element-head">
+              <span class="element-badge">EARTH</span>
+              <span class="element-signs">Capricorn · Taurus · Virgo</span>
+            </div>
+            <p>
+              With the January 7 New Moon in Capricorn, lock in your catalog, publishing splits, release calendar, and real-world hustle before the spring rush.
+            </p>
+          </article>
+
+          <article class="glass-card element-card">
+            <div class="element-head">
+              <span class="element-badge">FIRE</span>
+              <span class="element-signs">Aries · Leo · Sagittarius</span>
+            </div>
+            <p>
+              Channel raw energy into one focused drop rather than ten scattered drafts. Live stages, visuals, and confident delivery carry farthest under this cycle.
+            </p>
+          </article>
+
+          <article class="glass-card element-card">
+            <div class="element-head">
+              <span class="element-badge">WATER</span>
+              <span class="element-signs">Cancer · Scorpio · Pisces</span>
+            </div>
+            <p>
+              Trust emotional honesty in the writing. Stories rooted in family, roots, and resilience will resonate deeply with listeners looking for real vibration.
+            </p>
+          </article>
+        </div>
+
+        <p class="astro-disclaimer">Astrology and horoscopes are shared for reflection and entertainment.</p>
+      </div>
+    </section>
+
+    <!-- 8. Reader Survey Guide & Editorial Guardrails / NIL Policy -->
+    <section id="survey-guide" class="section-block">
+      <div class="container">
+        <div class="two-col-section">
+          <div class="glass-panel">
+            <span class="section-kicker">PUBLISHING PLAYBOOK</span>
+            <h2 class="sub-section-title">Reader Survey Guide</h2>
+            <p class="sub-lead">
+              Every VOY MAGAZINE issue opens with the same four-question survey, mirrored with companion polls on <a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer">@1FMStudio</a>.
+            </p>
+            <ul class="guide-list">
+              <li><strong>Keep it under 30 seconds:</strong> Cap every issue's survey at 4 questions so mobile readers finish it.</li>
+              <li><strong>Stay music-first:</strong> Ask about sound, energy, lyrics, and local impact—never personal-life claims or rumors.</li>
+              <li><strong>Keep voting lightweight:</strong> No required login or sensitive personal fields.</li>
+              <li><strong>Mirror on @1FMStudio:</strong> Post the top two questions as a companion X poll to drive readers back to VOY MAGAZINE.</li>
+              <li><strong>Permission-first follow-up:</strong> Tally write-ins weekly and obtain written artist approval before using any nominee's NIL for donations or merch.</li>
+            </ul>
+          </div>
+
+          <div id="guardrails" class="glass-panel guardrails-panel">
+            <span class="section-kicker">STANDARDS &amp; PERMISSION-FIRST NIL</span>
+            <h2 class="sub-section-title">Editorial Guardrails &amp; NIL Policy</h2>
+            <p class="sub-lead">
+              Every artist spotlight in VOY MAGAZINE is strictly editorial opinion and praise focused on the music, delivery, lyrics, and cultural impact.
+            </p>
+            <ul class="guide-list">
+              <li><strong>Opinion-only spotlights:</strong> We celebrate cadence, craft, and cultural influence—never stating rumors or personal-life claims as fact.</li>
+              <li><strong>Written NIL permission first:</strong> Before using any nominated artist's name, image, or likeness (NIL) to raise donations or sell merchandise, 1FMStudio requests written permission first.</li>
+              <li><strong>Authorized audio only:</strong> VOY MAGAZINE Vol. 1 Mixtape links only to official streams or artist-approved drops.</li>
+              <li><strong>Dedicated music home:</strong> Florida World Muzik Tour coverage stays cleanly separated from sports coverage.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FLORIDA WORLD MUZIK TOUR Tab View -->
+  <main id="view-tour" class="tab-view tour-view" role="tabpanel" aria-labelledby="tab-tour" tabindex="-1" hidden>
+    <!-- Tour hero with procedural stage spotlight + microphone vector -->
+    <section class="tour-hero" aria-label="Florida World Muzik Tour">
+      <div class="tour-stage-art" aria-hidden="true">
+        <svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMax meet" class="tour-stage-svg" focusable="false">
+          <defs>
+            <linearGradient id="tourBeam" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E6C4" stop-opacity="0.42"/>
+              <stop offset="1" stop-color="#E5A93B" stop-opacity="0"/>
+            </linearGradient>
+            <linearGradient id="tourGold" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F5E6C4"/>
+              <stop offset="0.5" stop-color="#E5A93B"/>
+              <stop offset="1" stop-color="#9A6A16"/>
+            </linearGradient>
+            <radialGradient id="tourFloor" cx="0.5" cy="0.5" r="0.5">
+              <stop offset="0" stop-color="#E5A93B" stop-opacity="0.35"/>
+              <stop offset="1" stop-color="#E5A93B" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <polygon points="400,0 250,470 550,470" fill="url(#tourBeam)"/>
+          <polygon points="120,0 300,470 380,470" fill="url(#tourBeam)" opacity="0.35"/>
+          <polygon points="680,0 420,470 500,470" fill="url(#tourBeam)" opacity="0.35"/>
+          <ellipse cx="400" cy="470" rx="260" ry="34" fill="url(#tourFloor)"/>
+          <path d="M60 470H740" stroke="#E5A93B" stroke-opacity="0.35" stroke-width="2"/>
+          <!-- artist silhouette gripping microphone -->
+          <g fill="#07070b" stroke="#E5A93B" stroke-opacity="0.55" stroke-width="1.6" stroke-linejoin="round">
+            <circle cx="392" cy="236" r="30"/>
+            <path d="M352 282c8-18 24-26 40-26s32 8 40 26l14 96-18 92h-20l-8-70-8 70h-20l-18-92z"/>
+            <path d="M356 292c-16 18-22 44-18 70l16-4c-2-18 2-36 12-50z"/>
+            <path d="M430 290c22 6 40-8 50-30l-12-10c-8 14-20 22-34 22z"/>
+          </g>
+          <!-- microphone -->
+          <g transform="translate(470 214) rotate(28)">
+            <rect x="-9" y="-26" width="18" height="30" rx="9" fill="url(#tourGold)"/>
+            <path d="M-7 -14h14M-8 -7h16M-7 0h14" stroke="#040406" stroke-opacity="0.5" stroke-width="1.4"/>
+            <rect x="-4" y="4" width="8" height="34" rx="3" fill="#1a1a22" stroke="#E5A93B" stroke-opacity="0.6"/>
+          </g>
+          <circle cx="470" cy="206" r="34" fill="#E5A93B" opacity="0.12"/>
+        </svg>
+      </div>
+
+      <div class="container tour-hero-inner">
+        <span class="section-kicker">1FMSTUDIO PRESENTS · FLORIDA MUSIC WORLD TOUR</span>
+        <h1 class="tour-hero-title">FLORIDA WORLD<br /><span>MUZIK TOUR</span></h1>
+        <p class="tour-hero-lead">
+          The home of Florida music's culture, energy, vibration, diversity, and expansion—published by <strong>1FMStudio</strong> (<a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer">@1FMStudio</a>) alongside VOY MAGAZINE.
+        </p>
+        <div class="tour-hero-actions">
+          <a href="#tour-documentary" class="gold-cta-btn">Watch the Documentary Feature</a>
+          <button type="button" class="ghost-btn" data-tab="voy" data-scroll="#survey">Vote in the VOY Survey</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 Mission -->
+    <section id="tour-mission" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">01 · TOUR MISSION</span>
+          <h2 class="section-title">Carry Florida Music to the World</h2>
+          <p class="section-lead">
+            Florida music is a mix of universal elements: culture, energy, vibration, diversity, and expansion. At its core, it is also a Florida hustle—records that tell how you came up, what you care about, and how you persevered through hard times.
+          </p>
+        </div>
+        <div class="pillars-grid">
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Culture &amp; Honesty</h3>
+            <p>When an artist brings their own come-up and their own interests into the music, some listeners push back on the vulnerability and others hear pure honesty. That honesty is the culture.</p>
+          </article>
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Diversity &amp; Expansion</h3>
+            <p>From South Florida hip-hop and Broward's reggae and Caribbean lineage to bilingual indie-soul, Florida music stretches far beyond one genre, city, or scene.</p>
+          </article>
+          <article class="glass-card pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Survey-First Discovery</h3>
+            <p>Every Florida World Muzik Tour issue opens with the VOY MAGAZINE survey, so readers nominate the voices and sounds they want covered next.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 Documentary -->
+    <section id="tour-documentary" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">02 · DOCUMENTARY FEATURE · 10 MINUTES</span>
+          <h2 class="section-title">What Is Florida Music?</h2>
+        </div>
+        <div class="glass-panel doc-panel">
+          <div class="doc-screen" aria-hidden="true">
+            <svg viewBox="0 0 640 360" class="doc-screen-svg" focusable="false">
+              <defs>
+                <linearGradient id="docBeam" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#F5E6C4" stop-opacity="0.38"/>
+                  <stop offset="1" stop-color="#E5A93B" stop-opacity="0"/>
+                </linearGradient>
+                <pattern id="docScales" width="28" height="16" patternUnits="userSpaceOnUse">
+                  <path d="M0 16a14 14 0 0 1 28 0M-14 8a14 14 0 0 1 28 0M14 8a14 14 0 0 1 28 0" fill="none" stroke="#E5A93B" stroke-opacity="0.16" stroke-width="1"/>
+                </pattern>
+              </defs>
+              <rect width="640" height="360" fill="#07070b"/>
+              <rect width="640" height="360" fill="url(#docScales)"/>
+              <polygon points="320,0 200,320 440,320" fill="url(#docBeam)"/>
+              <g fill="#040406" stroke="#E5A93B" stroke-opacity="0.6" stroke-width="1.5">
+                <circle cx="314" cy="150" r="22"/>
+                <path d="M284 184c6-14 18-20 30-20s24 6 30 20l10 70-12 66h-16l-6-52-6 52h-16l-12-66z"/>
+              </g>
+              <g transform="translate(372 150) rotate(26)">
+                <rect x="-7" y="-20" width="14" height="23" rx="7" fill="#E5A93B"/>
+                <rect x="-3" y="3" width="6" height="26" rx="2" fill="#1a1a22" stroke="#E5A93B" stroke-opacity="0.6"/>
+              </g>
+              <path d="M60 320H580" stroke="#E5A93B" stroke-opacity="0.35" stroke-width="2"/>
+              <text x="32" y="48" fill="#F5E6C4" font-family="Space Grotesk, Inter, sans-serif" font-size="20" letter-spacing="3">WHAT IS FLORIDA MUSIC?</text>
+              <text x="32" y="74" fill="#E5A93B" font-family="Inter, sans-serif" font-size="13" letter-spacing="2">10-MINUTE DOCUMENTARY FEATURE</text>
+            </svg>
+            <span class="doc-runtime">10:00</span>
+          </div>
+          <div class="doc-copy">
+            <p class="doc-lead">
+              A 10-minute documentary feature exploring the question at the heart of the tour: <strong>What Is Florida Music?</strong>
+            </p>
+            <ul class="guide-list">
+              <li><strong>Culture:</strong> records rooted in how artists came up and what they care about.</li>
+              <li><strong>Energy &amp; vibration:</strong> the delivery, cadence, and live-stage presence that carry Florida sound.</li>
+              <li><strong>Diversity:</strong> hip-hop, reggae and Caribbean lineage, bilingual indie-soul, and the next wave.</li>
+              <li><strong>Expansion:</strong> independent Florida voices traveling beyond the state.</li>
+            </ul>
+            <p class="doc-status">Documentary video coming soon from 1FMStudio. Follow <a href="https://x.com/1FMStudio" target="_blank" rel="noopener noreferrer">@1FMStudio on X</a> for the premiere.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 Mixtape -->
+    <section id="tour-mixtape" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">03 · CURATED COMPANION · VOL. 1</span>
+          <h2 class="section-title">VOY MAGAZINE Vol. 1 Mixtape</h2>
+          <p class="section-lead"><em>Florida Hustle &amp; Aquarian Frequency</em> — four sides carrying the tour's sound.</p>
+        </div>
+        <div class="mixtape-grid">
+          <article class="glass-card tape-card">
+            <div class="tape-head"><span class="tape-side">SIDE A</span><span class="tape-theme">Florida Hustle &amp; Flagship</span></div>
+            <h3>Kodak Black · Rick Ross &amp; Ace Hood</h3>
+            <p>Opening energy built on confident delivery, lyrical honesty, and the Florida hustle.</p>
+          </article>
+          <article class="glass-card tape-card">
+            <div class="tape-head"><span class="tape-side">SIDE B</span><span class="tape-theme">Female Voices &amp; Miami Energy</span></div>
+            <h3>City Girls · Trina · Yung Miami</h3>
+            <p>Bold Miami flows, chant-ready hooks, and commanding female voices from South Florida.</p>
+          </article>
+          <article class="glass-card tape-card">
+            <div class="tape-head"><span class="tape-side">SIDE C</span><span class="tape-theme">Next-Gen &amp; Indie Grind</span></div>
+            <h3>Luh Tyler · Lil Jerry &amp; K1</h3>
+            <p>Fresh cadences, melodic writing, and independent Florida sounds carrying the next wave.</p>
+          </article>
+          <article class="glass-card tape-card">
+            <div class="tape-head"><span class="tape-side">SIDE D</span><span class="tape-theme">Reggae Roots &amp; Bilingual Expansion</span></div>
+            <h3>South Florida Reggae · Quelle Rox</h3>
+            <p>Caribbean rhythms and bilingual indie-soul that carry the mixtape across borders.</p>
+          </article>
+        </div>
+        <p class="tour-inline-link"><button type="button" class="ghost-btn" data-tab="voy" data-scroll="#mixtape">See the full mixtape notes in VOY MAGAZINE →</button></p>
+      </div>
+    </section>
+
+    <!-- 04 New Moon schedule -->
+    <section id="tour-new-moon" class="section-block">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">04 · AQUARIAN AGE FREQUENCY</span>
+          <h2 class="section-title">Aquarian Age New Moon Schedule</h2>
+        </div>
+        <div class="moon-dates-grid">
+          <div class="glass-card moon-date-card">
+            <span class="moon-label">NEXT NEW MOON · 17° CAPRICORN</span>
+            <h3>Thursday, January 7, 2027</h3>
+            <p class="moon-time">3:24 PM ET</p>
+            <p class="moon-desc">Lays the business foundation: catalog, publishing splits, release calendar, and real-world hustle.</p>
+          </div>
+          <div class="glass-card moon-date-card moon-date-featured">
+            <span class="moon-label">AQUARIUS NEW MOON · ANNULAR SOLAR ECLIPSE</span>
+            <h3>Saturday, February 6, 2027</h3>
+            <p class="moon-time">10:56 AM ET · 17° Aquarius</p>
+            <p class="moon-desc">Amplifies the signal: decentralized media, independent ownership, community energy, and borderless sound.</p>
+          </div>
+        </div>
+        <blockquote class="moon-quote">
+          "The Capricorn New Moon lays the business foundation; the February 6 Aquarius New Moon eclipse amplifies the signal. Build the structure first, then broadcast it to the world."
+          <cite>— 1FMStudio New Moon Note</cite>
+        </blockquote>
+        <p class="astro-disclaimer">Astrology and horoscopes are shared for reflection and entertainment.</p>
+        <p class="tour-inline-link"><button type="button" class="ghost-btn" data-tab="voy" data-scroll="#new-moon">Read the creator horoscope in VOY MAGAZINE →</button></p>
+      </div>
+    </section>
+
+    <!-- 05 NIL artist fund -->
+    <section id="tour-nil-fund" class="section-block">
+      <div class="container">
+        <div class="glass-panel guardrails-panel">
+          <span class="section-kicker">05 · PERMISSION-FIRST NIL ARTIST FUND</span>
+          <h2 class="sub-section-title">Support Artists Only With Their Written OK</h2>
+          <p class="sub-lead">
+            The Florida World Muzik Tour artist fund is permission-first: no artist's name, image, or likeness is used to raise donations or sell merchandise until that artist has given written approval.
+          </p>
+          <ul class="guide-list">
+            <li><strong>Written NIL permission first:</strong> 1FMStudio requests written permission from a nominated artist before any fund or merch use of their NIL.</li>
+            <li><strong>Opinion-only spotlights:</strong> Editorial coverage celebrates the music, delivery, lyrics, and cultural impact—never rumors or personal-life claims.</li>
+            <li><strong>Authorized audio only:</strong> Mixtape features link only to official streams or artist-approved drops.</li>
+            <li><strong>Fund status:</strong> Donations open only after written NIL approval is on file. No donation link is live yet.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sleek Dark Glass Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img
+          src="assets/1fmstudio-logo-transparent.png"
+          alt="Transparent-background circular gold ONE FM STUDIO FLORIDA MUSIC seal featuring a minimalist number 1 with broadcast signal waves."
+          width="54"
+          height="54"
+        />
+        <div>
+          <p class="footer-title">VOY MAGAZINE — By 1FMStudio</p>
+          <p class="footer-sub">Florida World Muzik Tour · Voice of the Year (2026)</p>
+        </div>
+      </div>
+
+      <a
+        href="https://x.com/1FMStudio"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="nav-x-pill footer-x-link"
+      >
+        <span>@1FMStudio on X</span>
+        <span aria-hidden="true">→</span>
+      </a>
+
+      <div class="footer-tags" aria-label="Editorial tags">
+        <span>VOY Magazine</span>
+        <span>Voice of the Year</span>
+        <span>Florida Music</span>
+        <span>City Girls</span>
+        <span>Kodak Black</span>
+        <span>Mixtape</span>
+        <span>Reggae</span>
+        <span>New Moon</span>
+        <span>Aquarian Age</span>
+        <span>1FMStudio</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Tab-Switch Morph Loading Outro (procedural SVG + canvas only) -->
+  <div class="morph-overlay" id="morphOverlay" hidden aria-hidden="true">
+    <canvas id="morphCanvas" class="morph-canvas"></canvas>
+    <div class="morph-stage" aria-hidden="true">
+      <svg viewBox="0 0 400 460" class="morph-figure" focusable="false">
+        <defs>
+          <linearGradient id="morphBeam" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F5E6C4" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#E5A93B" stop-opacity="0"/>
+          </linearGradient>
+          <linearGradient id="morphGold" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#F5E6C4"/>
+            <stop offset="0.5" stop-color="#E5A93B"/>
+            <stop offset="1" stop-color="#9A6A16"/>
+          </linearGradient>
+          <radialGradient id="morphFloor" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#E5A93B" stop-opacity="0.4"/>
+            <stop offset="1" stop-color="#E5A93B" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <polygon class="morph-beam" points="200,0 80,410 320,410" fill="url(#morphBeam)"/>
+        <ellipse cx="200" cy="412" rx="150" ry="22" fill="url(#morphFloor)"/>
+        <path d="M30 412H370" stroke="#E5A93B" stroke-opacity="0.4" stroke-width="2"/>
+        <g class="morph-artist" fill="#060609" stroke="#E5A93B" stroke-width="1.8" stroke-linejoin="round">
+          <circle cx="192" cy="176" r="28"/>
+          <path d="M154 220c8-17 22-25 38-25s30 8 38 25l13 90-17 100h-19l-8-72-8 72h-19l-17-100z"/>
+          <path d="M158 230c-15 17-21 42-17 66l15-4c-2-17 2-34 11-47z"/>
+          <path d="M228 228c21 6 38-8 48-29l-12-9c-8 13-19 21-32 21z"/>
+        </g>
+        <g class="morph-mic" transform="translate(268 160) rotate(28)">
+          <circle r="30" fill="#E5A93B" opacity="0.16"/>
+          <rect x="-9" y="-26" width="18" height="30" rx="9" fill="url(#morphGold)"/>
+          <path d="M-7 -14h14M-8 -7h16M-7 0h14" stroke="#040406" stroke-opacity="0.5" stroke-width="1.4"/>
+          <rect x="-4" y="4" width="8" height="34" rx="3" fill="#16161d" stroke="#E5A93B" stroke-opacity="0.7"/>
+        </g>
+      </svg>
+    </div>
+    <div class="morph-status">
+      <p class="morph-caption" id="morphCaption">TUNING FREQUENCY · VOY MAGAZINE</p>
+      <div class="morph-progress"><span id="morphProgressBar"></span></div>
+    </div>
+  </div>
+  <p class="sr-honeypot" id="tabAnnouncer" role="status" aria-live="polite"></p>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

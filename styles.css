@@ -2,10 +2,10 @@
    Dark Glassmorphic 3D Golden Eclipse Aesthetic */
 
 :root {
-  --bg-obsidian: #040406;
-  --bg-elevated: #0b0b10;
-  --glass-bg: rgba(16, 16, 22, 0.62);
-  --glass-bg-strong: rgba(14, 14, 20, 0.82);
+  --bg-obsidian: #000000;
+  --bg-elevated: #050505;
+  --glass-bg: rgba(6, 6, 8, 0.78);
+  --glass-bg-strong: rgba(0, 0, 0, 0.92);
   --glass-border: rgba(255, 255, 255, 0.13);
   --glass-border-gold: rgba(229, 169, 59, 0.34);
   --text-primary: #f5f5f7;
@@ -92,7 +92,7 @@ a:hover {
   gap: 12px;
   padding: 8px 10px 8px 12px;
   border-radius: var(--radius-pill);
-  background: rgba(15, 15, 20, 0.72);
+  background: rgba(5, 5, 7, 0.80);
   border: 1px solid rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
@@ -190,7 +190,7 @@ a:hover {
   margin-top: 10px;
   width: min(520px, 100%);
   border-radius: var(--radius-lg);
-  background: rgba(12, 12, 18, 0.9);
+  background: rgba(5, 5, 7, 0.90);
   border: 1px solid rgba(255, 255, 255, 0.14);
   backdrop-filter: blur(26px);
   -webkit-backdrop-filter: blur(26px);
@@ -261,7 +261,7 @@ a:hover {
   display: flex;
   align-items: stretch;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 60%, rgba(110, 72, 18, 0.22) 0%, rgba(4, 4, 6, 0.95) 58%, #040406 100%);
+  background: radial-gradient(circle at 50% 60%, rgba(110, 72, 18, 0.06) 0%, rgba(0, 0, 0, 0.95) 58%, #000000 100%);
 }
 
 .eclipse-canvas {
@@ -285,7 +285,7 @@ a:hover {
   position: absolute;
   padding: 14px 18px;
   border-radius: 16px;
-  background: rgba(20, 20, 28, 0.44);
+  background: rgba(5, 5, 7, 0.80);
   border: 1px solid rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
@@ -416,7 +416,7 @@ a:hover {
   justify-content: center;
   font-size: 1.25rem;
   color: var(--text-primary);
-  background: rgba(18, 18, 24, 0.62);
+  background: rgba(5, 5, 7, 0.80);
   border: 1px solid rgba(255, 255, 255, 0.16);
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
@@ -490,7 +490,7 @@ a:hover {
 /* Survey Form */
 .survey-panel {
   border-color: var(--glass-border-gold);
-  background: linear-gradient(160deg, rgba(22, 19, 14, 0.72), rgba(12, 12, 18, 0.84));
+  background: linear-gradient(160deg, rgba(5, 5, 7, 0.80), rgba(5, 5, 7, 0.84));
 }
 
 .survey-fieldset {
@@ -1044,7 +1044,7 @@ a:hover {
 
 .moon-date-featured {
   border-color: var(--glass-border-gold);
-  background: linear-gradient(155deg, rgba(229, 169, 59, 0.12), rgba(14, 14, 20, 0.78));
+  background: linear-gradient(155deg, rgba(229, 169, 59, 0.12), rgba(5, 5, 7, 0.80));
 }
 
 .moon-label {
@@ -1322,7 +1322,7 @@ a:hover {
   padding: 5px;
   max-width: 100%;
   border-radius: var(--radius-pill);
-  background: rgba(12, 12, 18, 0.72);
+  background: rgba(5, 5, 7, 0.80);
   border: 1px solid rgba(255, 255, 255, 0.13);
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
@@ -1454,7 +1454,7 @@ a:hover {
   display: flex;
   align-items: flex-end;
   overflow: hidden;
-  background: radial-gradient(circle at 50% 38%, rgba(110, 72, 18, 0.26) 0%, rgba(4, 4, 6, 0.94) 55%, #040406 100%);
+  background: radial-gradient(circle at 50% 38%, rgba(110, 72, 18, 0.06) 0%, rgba(0, 0, 0, 0.94) 55%, #000000 100%);
 }
 
 .tour-stage-art {
@@ -1540,7 +1540,7 @@ a:hover {
   bottom: 12px;
   padding: 4px 10px;
   border-radius: var(--radius-pill);
-  background: rgba(4, 4, 6, 0.78);
+  background: rgba(0, 0, 0, 0.78);
   border: 1px solid var(--glass-border-gold);
   color: var(--gold-champagne);
   font-size: 0.76rem;
@@ -1572,7 +1572,7 @@ a:hover {
   z-index: 1000;
   display: grid;
   place-items: center;
-  background: #040406;
+  background: #000000;
   opacity: 0;
   pointer-events: none;
   overflow: hidden;
@@ -1743,7 +1743,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   border-color: rgba(229, 169, 59, 0.25);
-  background: linear-gradient(155deg, rgba(35, 28, 17, 0.8), rgba(12, 12, 18, 0.88) 65%);
+  background: linear-gradient(155deg, rgba(8, 7, 5, 0.92), rgba(2, 2, 3, 0.95) 65%);
   box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 6px 0 rgba(229, 169, 59, 0.08), inset 0 1px 0 rgba(245, 230, 196, 0.12);
 }
 
@@ -1949,7 +1949,7 @@ a:hover {
   padding: 16px 18px;
   border: 1px solid var(--glass-border-gold);
   border-radius: 16px;
-  background: rgba(18, 16, 12, 0.86);
+  background: rgba(5, 5, 7, 0.86);
 }
 
 .pillar-moon-dates strong {
@@ -2017,7 +2017,7 @@ a:hover {
   height: auto;
   border-radius: 14px;
   border: 1px solid rgba(229, 169, 59, 0.18);
-  background: radial-gradient(ellipse at 15% 40%, rgba(229, 169, 59, 0.13), transparent 65%), #07070b;
+  background: radial-gradient(ellipse at 15% 40%, rgba(229, 169, 59, 0.05), transparent 65%), #000;
 }
 
 #pillars .pillar-moon-card .pillar-diagram-caption {
@@ -2183,7 +2183,7 @@ a:hover {
 .tour-register-link { margin: 28px 0 0; }
 
 .register-page {
-  background: radial-gradient(ellipse at 70% 15%, rgba(110,72,18,.25), transparent 55%), var(--bg-obsidian);
+  background: radial-gradient(ellipse at 70% 15%, rgba(110,72,18,.06), transparent 55%), var(--bg-obsidian);
 }
 .register-hero { padding: 130px 0 36px; }
 .register-page #tour-registration { scroll-margin-top: 100px; }
@@ -2196,7 +2196,7 @@ a:hover {
   align-items: center;
   gap: 36px;
   border-color: var(--glass-border-gold);
-  background: linear-gradient(145deg, rgba(34,27,16,.85), rgba(10,10,15,.94));
+  background: linear-gradient(145deg, rgba(8,7,5,.94), rgba(2,2,3,.97));
   box-shadow: var(--shadow-glass), 0 8px 0 #15110a, inset 0 1px 0 rgba(245,230,196,.15);
 }
 .register-copy h1 {
@@ -2243,7 +2243,7 @@ a:hover {
   padding: 14px;
   border: 1px solid var(--glass-border);
   border-radius: 12px;
-  background: #050508;
+  background: #000;
   color: var(--gold-champagne);
   font: .82rem/1.6 ui-monospace, SFMono-Regular, Consolas, monospace;
   overflow-wrap: anywhere;
@@ -2297,7 +2297,7 @@ a:hover {
   position: relative;
   width: 100%;
   height: calc(var(--mic-height) + 132px);
-  background: radial-gradient(ellipse closest-side at 50% 42%, rgba(155,132,104,.42), rgba(110,91,70,.17) 50%, transparent 100%);
+  background: radial-gradient(ellipse closest-side at 50% 42%, rgba(155,132,104,.16), rgba(110,91,70,.06) 50%, transparent 100%);
 }
 .register-page .mic-drop {
   position: absolute;
@@ -2450,7 +2450,7 @@ a:hover {
   padding: 14px 16px;
   border: 1px solid rgba(229,169,59,.35);
   border-radius: 14px;
-  background: rgba(229,169,59,.07);
+  background: rgba(0,0,0,.6);
   color: var(--text-secondary);
   font-size: .88rem;
   line-height: 1.55;
@@ -2468,7 +2468,7 @@ a:hover {
   padding: 48px;
   overflow: hidden;
   border-color: var(--glass-border-gold);
-  background: radial-gradient(ellipse at 90% 20%, rgba(229,169,59,.16), transparent 58%), var(--glass-bg);
+  background: radial-gradient(ellipse at 90% 20%, rgba(229,169,59,.05), transparent 58%), var(--glass-bg);
 }
 .luh-feature-copy { min-width: 0; }
 .luh-feature-copy h2 { margin-bottom: 22px; }
@@ -2505,7 +2505,7 @@ a:hover {
   padding: 7px 10px;
   border: 1px solid var(--glass-border-gold);
   border-radius: 10px;
-  background: rgba(229,169,59,.07);
+  background: rgba(0,0,0,.6);
   color: var(--gold-champagne);
 }
 .nominee-youtube a:hover, .nominee-youtube a:focus-visible, .nominee-sources a:hover, .nominee-sources a:focus-visible {
@@ -2562,7 +2562,7 @@ a:hover {
   align-items: center;
   padding: 42px;
   border-color: var(--glass-border-gold);
-  background: radial-gradient(ellipse at 90% 10%,rgba(229,169,59,.16),transparent 60%),var(--glass-bg);
+  background: radial-gradient(ellipse at 90% 10%,rgba(229,169,59,.05),transparent 60%),var(--glass-bg);
 }
 .underground-feature p, .underground-card > p { color: var(--text-secondary); }
 .underground-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
@@ -2574,7 +2574,7 @@ a:hover {
   padding: 24px;
   border-radius: var(--radius-md);
   border: 1px solid var(--glass-border-gold);
-  background: rgba(229,169,59,.07);
+  background: rgba(0,0,0,.6);
   overflow-wrap: anywhere;
 }
 .soundcloud-track p { margin: 0; }
@@ -2592,7 +2592,7 @@ a:hover {
 .callout-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; margin-top: 22px; font-size: .9rem; }
 .front-callout .callout-links a:not(.luh-feature-back) {
   display: inline-block; padding: 8px 12px; border-radius: 10px;
-  border: 1px solid var(--glass-border-gold); background: rgba(229,169,59,.07);
+  border: 1px solid var(--glass-border-gold); background: rgba(0,0,0,.6);
 }
 @media (max-width: 800px) {
   .underground-hero { padding: 180px 0 28px; }

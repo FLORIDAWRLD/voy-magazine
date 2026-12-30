@@ -2606,3 +2606,304 @@ a:hover {
 .register-page .now-playing[hidden]{display:none}
 .register-page .song-toggle{background:transparent;color:#F5E6C4;border:1px solid rgba(245,230,196,.6);border-radius:999px;padding:.3rem .8rem;font:inherit;cursor:pointer}
 .register-page .song-toggle:hover,.register-page .song-toggle:focus-visible{background:rgba(245,230,196,.12);outline:2px solid #F5E6C4;outline-offset:2px}
+
+/* Ticket drop, registration form, personal ticket */
+.register-page .ticket-stage {
+  --ticket-width: min(100%, 470px);
+  height: auto;
+  min-height: 0;
+  padding: 8px 0 34px;
+  background: none;
+}
+.register-page .ticket-stage .ticket-drop {
+  position: relative;
+  top: auto;
+  left: auto;
+  display: block;
+  width: var(--ticket-width);
+  height: auto;
+  margin: 0 auto;
+  transform: none;
+  border-radius: 12px;
+}
+.register-page .ticket-stage .ticket-image {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 502;
+}
+.register-page .ticket-stage .mic-stage-line { bottom: 10px; }
+.register-page .ticket-stage.is-dropped {
+  height: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.register-page .ticket-stage noscript .save-seat {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  margin: 18px auto 0;
+}
+@keyframes ticketFloat {
+  0%, 100% { transform: translateY(0) rotate(-1.2deg); }
+  50% { transform: translateY(-7px) rotate(1.4deg); }
+}
+.ticket-stage:not(.is-dropping):not(.is-dropped) .ticket-drop:focus-visible .ticket-image {
+  animation: ticketFloat .8s ease-in-out 1;
+}
+@media (hover: hover) {
+  .ticket-stage:not(.is-dropping):not(.is-dropped) .ticket-drop:hover .ticket-image {
+    animation: ticketFloat .8s ease-in-out 1;
+  }
+}
+
+.reg-form, .ticket-result {
+  width: 100%;
+  margin: 8px auto 0;
+  text-align: left;
+}
+.reg-form[hidden], .ticket-result[hidden], .reg-error[hidden] { display: none !important; }
+.reg-form {
+  padding: 18px 16px 16px;
+  border: 1px solid rgba(229,169,59,.38);
+  border-radius: 16px;
+  background: #000;
+}
+.reg-form-title {
+  margin: 0 0 14px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--gold-champagne);
+  text-align: center;
+}
+.reg-field { margin: 0 0 12px; }
+.reg-field label {
+  display: block;
+  margin: 0 0 6px;
+  color: var(--gold-champagne);
+  font-size: .9rem;
+  font-weight: 600;
+}
+.reg-optional { color: var(--text-secondary); font-weight: 400; }
+.reg-field input {
+  display: block;
+  width: 100%;
+  min-height: 46px;
+  padding: 10px 12px;
+  border: 1px solid rgba(229,169,59,.45);
+  border-radius: 10px;
+  background: #050505;
+  color: #f7edd4;
+  font: inherit;
+}
+.reg-field input:focus-visible {
+  outline: 3px solid var(--gold-champagne);
+  outline-offset: 2px;
+}
+.reg-honey {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.reg-consent {
+  margin: 4px 0 12px;
+  color: var(--text-secondary);
+  font-size: .82rem;
+  line-height: 1.45;
+}
+.reg-error {
+  margin: 0 0 12px;
+  color: #ffb4a8;
+  font-size: .88rem;
+  line-height: 1.4;
+}
+.reg-submit, .ticket-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1px solid #e5a93b;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #f5d99e, #e5a93b 55%, #d49b30);
+  color: #100c06;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.reg-submit:disabled { opacity: .7; cursor: wait; }
+.reg-submit:focus-visible, .ticket-download:focus-visible {
+  outline: 3px solid var(--gold-champagne);
+  outline-offset: 3px;
+}
+.ticket-result { text-align: center; }
+.ticket-result-note {
+  margin: 0 0 12px;
+  color: var(--gold-champagne);
+  font-size: .95rem;
+}
+.ticket-download { margin-top: 14px; background: transparent; color: #f5e6c4; }
+.ticket-download:hover { background: rgba(245,230,196,.1); }
+
+.voy-ticket {
+  padding: 7px;
+  border-radius: 18px;
+  background: linear-gradient(115deg, #c4b5fd, #67e8f9, #fde68a, #f0abfc, #7dd3fc, #e5a93b, #a78bfa, #f9a8d4);
+  box-shadow: 0 10px 28px rgba(0,0,0,.55);
+  text-align: left;
+}
+.voy-ticket-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 64px;
+  min-height: 280px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #050505;
+}
+.voy-ticket-main {
+  position: relative;
+  min-width: 0;
+  padding: 16px 14px 14px;
+}
+.voy-ticket-art {
+  position: relative;
+  height: 54px;
+  margin: 0 0 6px;
+}
+.voy-eclipse {
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #000;
+  box-shadow: 0 0 0 3px #e5a93b, 0 0 14px 3px rgba(229,169,59,.75), inset 0 0 10px rgba(229,169,59,.35);
+}
+.voy-wave {
+  position: absolute;
+  left: 50px;
+  right: 0;
+  top: 16px;
+  width: calc(100% - 50px);
+  height: 22px;
+}
+.voy-palms {
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  width: 92px;
+  height: 28px;
+  opacity: .9;
+}
+.voy-ticket-brand {
+  margin: 4px 0 2px;
+  color: #f0d48a;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1.3;
+}
+.voy-ticket-admit {
+  margin: 0 0 10px;
+  color: #e5a93b;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1;
+}
+.voy-ticket-details { margin: 0; }
+.voy-ticket-details > div {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 8px;
+  margin: 0 0 6px;
+}
+.voy-ticket-details dt {
+  color: #c8b48a;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.voy-ticket-details dd {
+  margin: 0;
+  color: #f7edd4;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: .98rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.voy-barcode-panel {
+  margin-top: 10px;
+  padding: 8px 8px 6px;
+  border-radius: 6px;
+  background: #fff;
+  text-align: center;
+}
+.voy-barcode { display: block; width: 100%; height: 62px; }
+.voy-barcode-text {
+  margin: 2px 0 0;
+  color: #111;
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: .78rem;
+  letter-spacing: .08em;
+}
+.voy-ticket-stub {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  border-left: 2px dashed rgba(229,169,59,.85);
+  background: #080808;
+  padding: 12px 4px;
+}
+.voy-ticket-stub-admit {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #e5a93b;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .16em;
+}
+.voy-ticket-stub-no {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  color: #f0d48a;
+  font-size: .68rem;
+  letter-spacing: .04em;
+}
+.register-page .save-seat.save-seat-inline {
+  position: relative;
+  top: auto;
+  left: auto;
+  transform: none;
+  width: min(100%, 330px);
+  margin: 16px auto 0;
+  animation: saveSeatFade .35s ease both;
+}
+.register-page .save-seat.save-seat-inline[hidden] { display: none !important; }
+
+@media (max-width: 560px) {
+  .register-page .ticket-stage { --ticket-width: 100%; }
+  .voy-ticket-inner { grid-template-columns: minmax(0, 1fr) 52px; }
+  .voy-ticket-admit { font-size: 1.45rem; }
+  .voy-ticket-details > div { grid-template-columns: 68px minmax(0, 1fr); }
+  .voy-barcode { height: 56px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticket-drop, .ticket-drop *, .ticket-stage .ticket-drop .ticket-image {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+

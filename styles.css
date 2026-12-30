@@ -2601,3 +2601,8 @@ a:hover {
   .front-callout { padding: 24px 18px; }
   .soundcloud-track { padding: 18px; }
 }
+
+.register-page .now-playing{display:flex;align-items:center;justify-content:center;gap:.6rem;flex-wrap:wrap;margin:.9rem auto 0;color:#F5E6C4;font-size:.95rem;text-align:center}
+.register-page .now-playing[hidden]{display:none}
+.register-page .song-toggle{background:transparent;color:#F5E6C4;border:1px solid rgba(245,230,196,.6);border-radius:999px;padding:.3rem .8rem;font:inherit;cursor:pointer}
+.register-page .song-toggle:hover,.register-page .song-toggle:focus-visible{background:rgba(245,230,196,.12);outline:2px solid #F5E6C4;outline-offset:2px}

@@ -84,9 +84,27 @@
       timer = window.setTimeout(revealSeat, falling.animate ? 280 : 0);
     }
 
+    const song = document.getElementById("tourSong");
+    const nowPlaying = document.getElementById("nowPlaying");
+    const songToggle = document.getElementById("songToggle");
+    function playSong() {
+      if (!song) return;
+      if (nowPlaying) nowPlaying.hidden = false;
+      const p = song.play();
+      if (p && p.catch) p.catch(() => { if (songToggle) { songToggle.textContent = "▶ Play"; songToggle.setAttribute("aria-pressed", "false"); } });
+    }
+    if (song && songToggle) {
+      songToggle.addEventListener("click", () => {
+        if (song.paused) { song.play(); songToggle.textContent = "❚❚ Pause"; songToggle.setAttribute("aria-pressed", "true"); }
+        else { song.pause(); songToggle.textContent = "▶ Play"; songToggle.setAttribute("aria-pressed", "false"); }
+      });
+      song.addEventListener("ended", () => { songToggle.textContent = "▶ Play"; songToggle.setAttribute("aria-pressed", "false"); });
+    }
+
     link.addEventListener("click", e => {
       e.preventDefault();
       if (state !== "ready") return;
+      playSong();
       state = "dropping";
       keyboardActivated = e.detail === 0;
       stage.classList.add("is-dropping");

@@ -1,9 +1,6 @@
 (() => {
   "use strict";
   const link = document.getElementById("micDrop");
-  const mic = link && link.querySelector(".mic-falling");
-  const impact = link && link.querySelector(".mic-impact");
-  const shadow = link && link.querySelector(".mic-shadow");
   const status = document.getElementById("micDropStatus");
   const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const toggle = document.getElementById("menuToggle");
@@ -34,119 +31,123 @@
     });
   }
 
-  const micExit = link && link.querySelector(".mic-exit");
-  const micImage = link && link.querySelector(".mic-3d-image");
-  const flash = link && link.querySelector(".mic-flash");
 
-  function startIdle() {
-    if (motion.matches || !micImage) return;
-    micImage.classList.add("is-floating");
-  }
+  const stage = document.getElementById("micStage");
+  const falling = link && link.querySelector(".mic-falling");
+  const image = link && link.querySelector(".mic-3d-image");
+  const floor = stage && stage.querySelector(".mic-stage-line");
+  const impact = stage && stage.querySelector(".mic-impact");
+  const saveSeat = document.getElementById("saveSeat");
+  const hint = document.getElementById("micSaveHint");
+  let state = "ready";
+  let keyboardActivated = false;
 
-  function stopIdle() {
-    if (micImage) micImage.classList.remove("is-floating");
-  }
-
-  function playDrop(disappear) {
-    animations.forEach(a => a.cancel());
-    animations = [];
-    stopIdle();
-    if (motion.matches || !mic || !mic.animate) return;
-    const duration = 950;
-    const drop = mic.animate([
-      { offset: 0, transform: "translateY(-220px) rotate(-85deg)", opacity: 0, easing: "cubic-bezier(.45,0,.9,.6)" },
-      { offset: .12, opacity: 1 },
-      { offset: .62, transform: "translateY(0) rotate(0deg)", opacity: 1, easing: "ease-out" },
-      { offset: .76, transform: "translateY(-20px) rotate(-8deg)", opacity: 1, easing: "ease-in" },
-      { offset: .9, transform: "translateY(0) rotate(2deg)", opacity: 1 },
-      { offset: 1, transform: "translateY(0) rotate(0deg)", opacity: 1 }
-    ], { duration, fill: "none" });
-    animations.push(drop);
-    animations.push(shadow.animate([
-      { offset: 0, opacity: .1, transform: "scale(.35)" },
-      { offset: .62, opacity: .65, transform: "scale(1)" },
-      { offset: .76, opacity: .4, transform: "scale(.85)" },
-      { offset: 1, opacity: .65, transform: "scale(1)" }
-    ], { duration }));
-    animations.push(impact.animate([
-      { offset: 0, opacity: 0, transform: "scale(.5)" },
-      { offset: .61, opacity: 0, transform: "scale(.5)" },
-      { offset: .65, opacity: .9, transform: "scale(.6)" },
-      { offset: 1, opacity: 0, transform: "scale(1.5)" }
-    ], { duration }));
-
-    if (disappear) {
-      animations.push(micExit.animate([
-        { offset: 0, opacity: 1, transform: "scale(1)", filter: "brightness(1)", easing: "ease-in" },
-        { offset: .35, opacity: .85, transform: "scale(1.04)", filter: "brightness(1.6)", easing: "ease-in" },
-        { offset: 1, opacity: 0, transform: "scale(.12)", filter: "brightness(1.8)" }
-      ], { delay: duration, duration: 380, fill: "forwards" }));
-      animations.push(shadow.animate([
-        { opacity: .65 },
-        { opacity: 0 }
-      ], { delay: duration, duration: 380, fill: "forwards" }));
-      animations.push(flash.animate([
-        { offset: 0, opacity: 0, transform: "scale(.4)" },
-        { offset: .35, opacity: .9, transform: "scale(.9)" },
-        { offset: 1, opacity: 0, transform: "scale(1.25)" }
-      ], { delay: duration + 60, duration: 340, fill: "none" }));
-    } else {
-      drop.onfinish = () => startIdle();
-      if (motion.matches) stopIdle();
+  if (link && stage && falling && image && floor && impact && saveSeat) {
+    function revealSeat() {
+      if (state === "dropped") return;
+      state = "dropped";
+      window.clearTimeout(timer);
+      timer = null;
+      const active = document.activeElement;
+      const restoreFocus = keyboardActivated || active === link;
+      link.hidden = true;
+      stage.classList.remove("is-dropping");
+      stage.classList.add("is-dropped");
+      if (hint) hint.hidden = true;
+      animations.forEach(a => {
+        a.onfinish = null;
+        a.cancel();
+      });
+      animations = [];
+      saveSeat.hidden = false;
+      status.textContent = "Select Save a Seat to continue to Stripe checkout";
+      if (restoreFocus) saveSeat.focus({ preventScroll: true });
     }
-  }
 
-  function resetMic() {
-    window.clearTimeout(timer);
-    timer = null;
-    animations.forEach(a => {
-      a.onfinish = null;
-      a.cancel();
-    });
-    animations = [];
-    status.textContent = "Continues to Stripe checkout";
-    stopIdle();
-    startIdle();
-  }
+    function fadeOut() {
+      animations.forEach(a => {
+        a.onfinish = null;
+        a.cancel();
+      });
+      animations = [];
+      window.clearTimeout(timer);
+      falling.style.transform = "none";
+      if (falling.animate) {
+        const fade = falling.animate([{ opacity: 1 }, { opacity: 0 }], {
+          duration: 200,
+          easing: "ease-out",
+          fill: "forwards"
+        });
+        animations.push(fade);
+        fade.onfinish = revealSeat;
+      }
+      timer = window.setTimeout(revealSeat, falling.animate ? 280 : 0);
+    }
 
-  if (link) {
-    playDrop(false);
     link.addEventListener("click", e => {
-      if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-      if (timer !== null) {
-        e.preventDefault();
+      e.preventDefault();
+      if (state !== "ready") return;
+      state = "dropping";
+      keyboardActivated = e.detail === 0;
+      stage.classList.add("is-dropping");
+      link.setAttribute("aria-disabled", "true");
+
+      if (motion.matches) {
+        fadeOut();
         return;
       }
-      if (motion.matches || !mic || !mic.animate) return; // Follow the normal link immediately.
-      e.preventDefault();
-      playDrop(true);
-      status.textContent = "Opening Stripe checkout…";
-      timer = window.setTimeout(() => {
-        window.location.assign(link.href);
-        // Reset in case navigation is interrupted.
-        timer = window.setTimeout(resetMic, 2000);
-      }, 1400);
-    });
-    const changeMotion = () => {
-      if (motion.matches) {
-        if (timer !== null) {
-          // Keep the microphone still while the clicked checkout opens.
-          animations.forEach(a => {
-            a.onfinish = null;
-            a.cancel();
-          });
-          animations = [];
-        } else {
-          resetMic();
-        }
-        stopIdle();
-      } else if (timer === null) {
-        startIdle();
+      if (!falling.animate) {
+        revealSeat();
+        return;
       }
+
+      const duration = 900;
+      const floorTop = floor.getBoundingClientRect().top;
+      const height = image.offsetHeight;
+      const centerY = falling.getBoundingClientRect().top + falling.getBoundingClientRect().height / 2;
+      // The microphone lies nearly horizontal after rotating 62 degrees.
+      const landingY = floorTop - height * .165 - centerY;
+      const hoverStyle = window.getComputedStyle(image).transform;
+      let initialRotation = 0;
+      if (hoverStyle && hoverStyle.startsWith("matrix(")) {
+        const values = hoverStyle.slice(7, -1).split(",").map(Number);
+        initialRotation = Math.atan2(values[1], values[0]) * 180 / Math.PI;
+      }
+
+      const frames = [];
+      const frame = (offset, x, y, rotation, opacity = 1) => {
+        frames.push({
+          offset,
+          transform: `translate(${x.toFixed(2)}px, ${y.toFixed(2)}px) rotate(${rotation.toFixed(2)}deg)`,
+          opacity
+        });
+      };
+      frame(0, 0, 0, initialRotation);
+      frame(.12, 0, -7, -7);
+      const steps = 12;
+      for (let i = 1; i <= steps; i++) {
+        const t = i / steps;
+        frame(.12 + .54 * t, 6 * t * t, -7 + (landingY + 7) * t * t, -7 + 69 * t);
+      }
+      frame(.76, 9, landingY - 17, 57, 1);
+      frame(.85, 11, landingY, 62, .75);
+      frame(1, 12, landingY, 63, 0);
+
+      const drop = falling.animate(frames, { duration, easing: "linear", fill: "forwards" });
+      animations.push(drop);
+      animations.push(impact.animate([
+        { opacity: 0, transform: "translateX(-50%) scaleX(.45)" },
+        { offset: .22, opacity: 1, transform: "translateX(-50%) scaleX(.85)" },
+        { opacity: 0, transform: "translateX(-50%) scaleX(1.25)" }
+      ], { delay: duration * .66, duration: duration * .34, easing: "ease-out", fill: "none" }));
+      drop.onfinish = revealSeat;
+      timer = window.setTimeout(revealSeat, duration + 100);
+    });
+
+    const changeMotion = () => {
+      if (motion.matches && state === "dropping") fadeOut();
     };
     if (motion.addEventListener) motion.addEventListener("change", changeMotion);
-    window.addEventListener("pageshow", e => {
-      if (e.persisted || timer !== null) resetMic();
-    });
+    else if (motion.addListener) motion.addListener(changeMotion);
   }
 })();

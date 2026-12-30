@@ -42,7 +42,7 @@
           height="42"
         />
       </a>
-      <a href="register.html" class="nav-x-pill nav-register">Save a Spot</a>
+      <a href="register.html" class="nav-x-pill nav-register">Save a Seat</a>
         <a
         href="https://x.com/1FMStudio"
         target="_blank"
@@ -76,6 +76,9 @@
         <svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="micGradTab" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E6C4"/><stop offset="0.55" stop-color="#E5A93B"/><stop offset="1" stop-color="#C08A24"/></linearGradient></defs><rect x="8.2" y="1.8" width="7.6" height="11.6" rx="3.8" fill="url(#micGradTab)"/><path d="M5.6 10.6a6.4 6.4 0 0 0 12.8 0" fill="none" stroke="url(#micGradTab)" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17v3.4M8.4 20.8h7.2" fill="none" stroke="url(#micGradTab)" stroke-width="1.7" stroke-linecap="round"/></svg>
         <span>FLORIDA WORLD MUZIK TOUR</span>
       </button>
+      <button type="button" class="site-tab" role="tab" id="tab-underground" aria-controls="view-underground" aria-selected="false" tabindex="-1" data-tab="underground">
+        <span>UNDERGROUND ARTISTS</span>
+      </button>
     </div>
 
     <!-- Glassmorphic Section Jump Drawer -->
@@ -91,9 +94,13 @@
             <span><svg class="mic-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><defs><linearGradient id="micGradDrawer" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E6C4"/><stop offset="0.55" stop-color="#E5A93B"/><stop offset="1" stop-color="#C08A24"/></linearGradient></defs><rect x="8.2" y="1.8" width="7.6" height="11.6" rx="3.8" fill="url(#micGradDrawer)"/><path d="M5.6 10.6a6.4 6.4 0 0 0 12.8 0" fill="none" stroke="url(#micGradDrawer)" stroke-width="1.7" stroke-linecap="round"/><path d="M12 17v3.4M8.4 20.8h7.2" fill="none" stroke="url(#micGradDrawer)" stroke-width="1.7" stroke-linecap="round"/></svg> FLORIDA WORLD MUZIK TOUR</span>
             <small>Mission · Documentary · Mixtape · New Moon · NIL Fund</small>
           </button>
+          <button type="button" class="drawer-tab" role="tab" id="drawerTabUnderground" aria-controls="view-underground" aria-selected="false" data-tab="underground" data-close-drawer>
+            <span>UNDERGROUND ARTISTS</span>
+            <small>Most-Played Florida Tracks on SoundCloud</small>
+          </button>
         </div>
         <ul class="drawer-links drawer-common">
-          <li><a href="register.html" data-close-drawer><span>→</span> Save a Spot</a></li>
+          <li><a href="register.html" data-close-drawer><span>→</span> Save a Seat</a></li>
           <li><a href="#share" data-close-drawer><span>→</span> Share &amp; Embed</a></li>
         </ul>
         <p class="drawer-eyebrow drawer-eyebrow-sections" id="drawerSectionsLabel">VOY MAGAZINE SECTIONS</p>
@@ -101,10 +108,16 @@
           <li><a href="#survey" data-close-drawer><span>00</span> Voice of the Year Survey</a></li>
           <li><a href="#pillars" data-close-drawer><span>01</span> Editorial Pillars</a></li>
           <li><a href="#nominees" data-close-drawer><span>02</span> 2026 Nominee Slate</a></li>
-          <li><a href="#mixtape" data-close-drawer><span>03</span> Vol. 1 Mixtape</a></li>
-          <li><a href="#new-moon" data-close-drawer><span>04</span> Aquarian New Moon Horoscope</a></li>
-          <li><a href="#survey-guide" data-close-drawer><span>05</span> Reader Survey Guide</a></li>
-          <li><a href="#guardrails" data-close-drawer><span>06</span> Guardrails &amp; NIL Policy</a></li>
+          <li><a href="#luh-tyler-feature" data-close-drawer><span>03</span> Feature: Luh Tyler</a></li>
+          <li><a href="#mixtape" data-close-drawer><span>04</span> Vol. 1 Mixtape</a></li>
+          <li><a href="#new-moon" data-close-drawer><span>05</span> Aquarian New Moon Horoscope</a></li>
+          <li><a href="#survey-guide" data-close-drawer><span>06</span> Reader Survey Guide</a></li>
+          <li><a href="#guardrails" data-close-drawer><span>07</span> Guardrails &amp; NIL Policy</a></li>
+        </ul>
+        <ul class="drawer-links" data-drawer-for="underground" hidden>
+          <li><a href="#underground-featured" data-close-drawer><span>01</span> Featured: Cochise</a></li>
+          <li><a href="#underground-more" data-close-drawer><span>02</span> More Underground Florida Artists</a></li>
+          <li><a href="#hot-song-underground" data-close-drawer><span>03</span> Hot Song: Hotboii</a></li>
         </ul>
         <ul class="drawer-links" data-drawer-for="tour" hidden>
           <li><a href="#tour-mission" data-close-drawer><span>01</span> Tour Mission</a></li>
@@ -220,9 +233,9 @@
                   <span class="radio-meta">Miami · Solo Breakout</span>
                 </label>
                 <label class="radio-card">
-                  <input type="radio" name="voice_of_the_year" value="Rick Ross & Ace Hood" />
-                  <span class="radio-label">Rick Ross &amp; Ace Hood</span>
-                  <span class="radio-meta">Miami &amp; Port St. Lucie</span>
+                  <input type="radio" name="voice_of_the_year" value="Rick Ross" />
+                  <span class="radio-label">Rick Ross</span>
+                  <span class="radio-meta">Miami, FL</span>
                 </label>
                 <label class="radio-card">
                   <input type="radio" name="voice_of_the_year" value="Quelle Rox" />
@@ -238,6 +251,21 @@
                   <input type="radio" name="voice_of_the_year" value="South Florida Reggae & Caribbean Lineage" />
                   <span class="radio-label">South Florida Reggae &amp; Caribbean Lineage</span>
                   <span class="radio-meta">Broward &amp; South FL</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Isaiah Falls" />
+                  <span class="radio-label">Isaiah Falls</span>
+                  <span class="radio-meta">Orlando, FL · R&amp;B</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Lil Poppa" />
+                  <span class="radio-label">Lil Poppa</span>
+                  <span class="radio-meta">Jacksonville, FL · In Tribute</span>
+                </label>
+                <label class="radio-card">
+                  <input type="radio" name="voice_of_the_year" value="Hotboii" />
+                  <span class="radio-label">Hotboii</span>
+                  <span class="radio-meta">Orlando, FL · Hot Song</span>
                 </label>
                 <label class="radio-card radio-card-other">
                   <input type="radio" name="voice_of_the_year" value="Other nominee (write-in below)" />
@@ -546,6 +574,30 @@
       </div>
     </section>
 
+    <!-- New nominee welcome and hot song -->
+    <section id="new-nominees" class="section-block front-callouts-section" aria-label="New nominees and hot song">
+      <div class="container front-callouts">
+          <article class="glass-panel front-callout" id="lil-poppa-welcome">
+            <span class="section-kicker">NEW NOMINEE · IN TRIBUTE</span>
+            <h2 class="callout-title">Welcoming Lil Poppa to the Nominee Slate</h2>
+            <p>Lil Poppa was a rapper from Jacksonville, Florida, who died in February 2026. Through songs like <em>Love &amp; War</em>, he brought a melodic, heartfelt style that we believe remains an important part of Florida music. We honor his music by adding him to the VOY MAGAZINE nominee slate.</p>
+            <div class="callout-links">
+              <button type="button" class="vote-jump-btn" data-select-nominee="Lil Poppa">Select Lil Poppa in Survey ↑</button>
+              <a class="luh-feature-back" href="#nominee-lil-poppa">View Lil Poppa's nominee card</a>
+            </div>
+          </article>
+          <article class="glass-panel front-callout" id="hot-song">
+            <span class="section-kicker">HOT SONG · DECEMBER 2026</span>
+            <h2 class="callout-title">Hotboii — Scars</h2>
+            <p>We picked <em>Scars</em> as this edition's Hot Song because it is Hotboii's newest single, released in December 2026, with its official video premiering on December 18. In our editorial view, it's a great introduction to the Orlando rapper's latest music.</p>
+            <div class="callout-links">
+              <a class="nominee-youtube-link" href="https://www.youtube.com/watch?v=yQxiaMbrPzs" target="_blank" rel="noopener noreferrer">Watch Scars on YouTube <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a>
+              <a class="nominee-youtube-link" href="https://soundcloud.com/itshotboii/scars" target="_blank" rel="noopener noreferrer">Listen to Scars on SoundCloud <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+      </div>
+    </section>
+
     <!-- 4. Interactive Filterable 2026 Nominee Slate -->
     <section id="nominees" class="section-block">
       <div class="container">
@@ -558,11 +610,11 @@
         </div>
 
         <div class="filter-bar" role="group" aria-label="Filter nominees by lane">
-          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (9)</button>
+          <button type="button" class="filter-pill is-active" data-filter="all" aria-pressed="true">All (12)</button>
           <button type="button" class="filter-pill" data-filter="female" aria-pressed="false">Female Voices (4)</button>
-          <button type="button" class="filter-pill" data-filter="flagship" aria-pressed="false">Flagship (2)</button>
-          <button type="button" class="filter-pill" data-filter="young" aria-pressed="false">Young &amp; Indie (2)</button>
-          <button type="button" class="filter-pill" data-filter="expansion" aria-pressed="false">Expansion (1)</button>
+          <button type="button" class="filter-pill" data-filter="flagship" aria-pressed="false">Flagship (3)</button>
+          <button type="button" class="filter-pill" data-filter="young" aria-pressed="false">Young &amp; Indie (4)</button>
+          <button type="button" class="filter-pill" data-filter="expansion" aria-pressed="false">Expansion (2)</button>
           <button type="button" class="filter-pill" data-filter="reggae" aria-pressed="false">Reggae (1)</button>
         </div>
 
@@ -577,6 +629,7 @@
             <p class="nominee-copy">
               In our view, Kodak Black's music captures the sound of hustling and refusing to fold. His cadence and phrasing carry a raw honesty that turns a local story into a Florida anthem.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=kiB9qk4gnt4" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Super Gremlin <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Kodak Black">Select in Survey ↑</button>
           </article>
 
@@ -590,6 +643,7 @@
             <p class="nominee-copy">
               Bringing unapologetic Miami energy and chant-ready hooks straight from South Florida to mainstream hip-hop, City Girls stamped a bold female blueprint onto modern Florida rap.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=QryoOF5jEbc" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Twerk ft. Cardi B <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="City Girls">Select in Survey ↑</button>
           </article>
 
@@ -603,6 +657,7 @@
             <p class="nominee-copy">
               Trina's commanding delivery, confident lyrics, and unmistakable flow made her a defining voice in South Florida hip-hop. In our view, her music helped establish a lasting blueprint for generations of Florida artists.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=ioABkyx_n3k" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: F*ck Love ft. Tory Lanez <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Trina">Select in Survey ↑</button>
           </article>
 
@@ -616,6 +671,7 @@
             <p class="nominee-copy">
               Closing out 2026 with Billboard staff naming <em>Spend Dat</em> the top rap song of the year, Yung Miami turned South Florida charisma into a solo headline moment.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=NSZ26l3DIKE" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Spend Dat <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Yung Miami">Select in Survey ↑</button>
           </article>
 
@@ -629,20 +685,22 @@
             <p class="nominee-copy">
               Across <em>Florida Boy</em> (2025) and <em>OTM$</em> (December 2026), Luh Tyler brings an effortless, cool-headed delivery that we think shows how the young Florida sound can travel nationwide without forcing it.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=X9X_qq35OZg" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Law &amp; Order <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Luh Tyler">Select in Survey ↑</button>
           </article>
 
           <article class="glass-card nominee-card" data-categories="flagship">
             <div class="nominee-top">
-              <span class="honor-badge">Culture Standard-Bearers</span>
-              <span class="roots-tag">Miami &amp; Port St. Lucie, FL</span>
+              <span class="honor-badge">Culture Standard-Bearer</span>
+              <span class="roots-tag">Miami, FL</span>
             </div>
-            <h3>Rick Ross &amp; Ace Hood</h3>
+            <h3>Rick Ross</h3>
             <p class="nominee-lane">Personal Hustle &amp; Blueprint</p>
             <p class="nominee-copy">
-              Both artists rap about business, but the business is deeply personal—their own come-up, their own tastes, and their own ambition put straight into the music. That willingness to be honest about what you want is the backbone of Florida culture.
+              In our editorial view, Rick Ross brings ambition and confidence to his music, writing about business, his own taste, and his ambitions. We see his deep, commanding delivery as a defining part of Florida’s sound.
             </p>
-            <button type="button" class="vote-jump-btn" data-select-nominee="Rick Ross & Ace Hood">Select in Survey ↑</button>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=a35rNEBNiO4" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Aston Martin Music ft. Drake, Chrisette Michele <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Rick Ross">Select in Survey ↑</button>
           </article>
 
           <article class="glass-card nominee-card" data-categories="female expansion">
@@ -655,6 +713,7 @@
             <p class="nominee-copy">
               Featured in Billboard's <em>On the Radar Latin</em> in 2026, Quelle Rox glides naturally between English and Spanish with warm indie-soul textures—a reminder that Florida music stretches far beyond one genre.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=qF-8OOlYVa4" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: WHIPPED CREAM DREAM <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Quelle Rox">Select in Survey ↑</button>
           </article>
 
@@ -668,7 +727,49 @@
             <p class="nominee-copy">
               Lil Jerry blends Hialeah street rap with melodic writing, while Carol City's K1 stays rooted in independent grind with no shortcuts. Together they represent the neighborhood hustle feeding Florida's next wave.
             </p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=ltKsx-eoGqQ" target="_blank" rel="noopener noreferrer">Lil Jerry, most viewed on YouTube: Gamble <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
             <button type="button" class="vote-jump-btn" data-select-nominee="Lil Jerry & K1">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" id="nominee-isaiah-falls" data-categories="young expansion">
+            <div class="nominee-top">
+              <span class="honor-badge">Florida R&amp;B Spotlight</span>
+              <span class="roots-tag">Orlando, FL</span>
+            </div>
+            <h3>Isaiah Falls</h3>
+            <p class="nominee-lane">Orlando R&amp;B</p>
+            <div class="nominee-copy">
+              <p>Isaiah Falls brings Orlando R&amp;B to this Florida slate. He wrote <em>Florida Baby</em> as an ode to his home state, and Billboard named him its R&amp;B/Hip-Hop Rookie of the Month for September 2024. In our editorial view, his smooth sound adds another dimension to Florida music.</p>
+            </div>
+            <p class="nominee-sources">Source: <a href="https://www.billboard.com/music/rb-hip-hop/isaiah-falls-florida-baby-september-rb-hip-hop-rookie-the-month-1235783777/" target="_blank" rel="noopener noreferrer">Billboard<span class="nominee-sr"> (opens in a new tab)</span></a> · <a href="https://x.com/IsaiahFalls" target="_blank" rel="noopener noreferrer">Isaiah Falls on X @IsaiahFalls<span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            <p class="nominee-youtube"><a href="https://www.youtube.com/watch?v=iO9zh44EmsM" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: BUTTERFLIES (with Joyce Wrice) <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Isaiah Falls">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" id="nominee-lil-poppa" data-categories="flagship">
+            <div class="nominee-top">
+              <span class="honor-badge">In Tribute</span>
+              <span class="roots-tag">Jacksonville, FL</span>
+            </div>
+            <h3>Lil Poppa</h3>
+            <p class="nominee-lane">Melodic Jacksonville Rap</p>
+            <p class="nominee-copy">Lil Poppa brought Jacksonville's melodic rap to listeners through songs such as <em>Love &amp; War</em> and <em>Eternal Living</em>. We remember him here as an artist whose music, in our view, gave Florida rap a deeply emotional voice.</p>
+            <p class="nominee-youtube"><a class="" href="https://www.youtube.com/watch?v=5wBXkvwy3Rg" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Love &amp; War <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Lil Poppa">Select in Survey ↑</button>
+          </article>
+
+          <article class="glass-card nominee-card" id="nominee-hotboii" data-categories="young">
+            <div class="nominee-top">
+              <span class="honor-badge">Hot Song Nominee</span>
+              <span class="roots-tag">Orlando, FL</span>
+            </div>
+            <h3>Hotboii</h3>
+            <p class="nominee-lane">Orlando Melodic Rap</p>
+            <div class="nominee-copy">
+              <p>Orlando rapper and singer Hotboii first shared music on SoundCloud and YouTube, and his newer single <em>Scars</em> arrived in December 2026. In our editorial view, his melodic delivery brings another strong Central Florida voice to the slate.</p>
+            </div>
+            <p class="nominee-youtube"><a class="" href="https://www.youtube.com/watch?v=KjYCh2an8fc" target="_blank" rel="noopener noreferrer">Most viewed on YouTube: Don't Need Time <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            <button type="button" class="vote-jump-btn" data-select-nominee="Hotboii">Select in Survey ↑</button>
           </article>
 
           <article class="glass-card nominee-card" data-categories="reggae">
@@ -683,6 +784,47 @@
             </p>
             <button type="button" class="vote-jump-btn" data-select-nominee="South Florida Reggae & Caribbean Lineage">Select in Survey ↑</button>
           </article>
+        </div>
+        <p class="nominee-youtube-note">YouTube links show the most-viewed music video found in the Videos tab of each artist's official YouTube channel, based on view counts checked December 28, 2026. This comparison does not include videos posted on other channels or Shorts.</p>
+      </div>
+    </section>
+
+    <!-- Fan choice feature: Luh Tyler -->
+    <section id="luh-tyler-feature" class="section-block" aria-labelledby="luh-tyler-title">
+      <div class="container">
+        <div class="glass-panel luh-feature">
+          <div class="luh-feature-copy">
+            <span class="section-kicker">FAN CHOICE · FLORIDA RAP</span>
+            <h2 class="section-title" id="luh-tyler-title">Luh Tyler: Fan Choice for Florida’s Most Exciting Artist</h2>
+            <p class="section-lead">Luh Tyler is the fan choice for the most exciting artist in Florida right now.</p>
+            <p>The Tallahassee rapper and singer-songwriter is known for Florida rap. Following <em>Florida Boy</em> (2025), he released <em>Destined For Greatness</em> in June 2026 and the single <em>OTM$</em> in December 2026.</p>
+            <p>As a fan choice, Luh Tyler stands out for his relaxed, confident delivery and the fresh energy his music brings to Florida’s next wave.</p>
+            <div class="luh-feature-actions">
+              <button type="button" class="gold-cta-btn" data-select-nominee="Luh Tyler">Select Luh Tyler in Survey ↑</button>
+              <a class="luh-feature-back" href="#nominees">See the full nominee slate</a>
+            </div>
+            <p class="luh-feature-note">This fan choice feature is separate from the reader survey and is not a survey result.</p>
+          </div>
+          <div class="luh-feature-side">
+            <svg class="luh-feature-art" viewBox="0 0 360 380" role="img" aria-labelledby="luhArtTitle luhArtDesc">
+                <title id="luhArtTitle">Abstract gold sound wave</title>
+                <desc id="luhArtDesc">Original illustration of gold sound-wave bars rising inside concentric gold circles on a dark background.</desc>
+                <defs>
+                  <linearGradient id="luhGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F5E6C4"/><stop offset="1" stop-color="#E5A93B"/></linearGradient>
+                  <radialGradient id="luhGlow"><stop offset="0" stop-color="#E5A93B" stop-opacity=".28"/><stop offset="1" stop-color="#E5A93B" stop-opacity="0"/></radialGradient>
+                </defs>
+                <circle cx="180" cy="190" r="178" fill="url(#luhGlow)"/>
+                <circle cx="180" cy="190" r="164" fill="none" stroke="#E5A93B" stroke-opacity=".32"/>
+                <circle cx="180" cy="190" r="143" fill="none" stroke="#F5E6C4" stroke-opacity=".15" stroke-dasharray="2 7"/>
+                <ellipse cx="180" cy="190" rx="174" ry="65" transform="rotate(-24 180 190)" fill="none" stroke="#F5E6C4" stroke-opacity=".28"/>
+                <rect x="45.0" y="178.0" width="4.5" height="24.0" rx="2.25" fill="url(#luhGold)"/><rect x="54.3" y="174.8" width="4.5" height="30.5" rx="2.25" fill="url(#luhGold)"/><rect x="63.6" y="173.7" width="4.5" height="32.6" rx="2.25" fill="url(#luhGold)"/><rect x="72.9" y="166.8" width="4.5" height="46.4" rx="2.25" fill="url(#luhGold)"/><rect x="82.2" y="160.4" width="4.5" height="59.2" rx="2.25" fill="url(#luhGold)"/><rect x="91.5" y="168.3" width="4.5" height="43.4" rx="2.25" fill="url(#luhGold)"/><rect x="100.8" y="148.8" width="4.5" height="82.4" rx="2.25" fill="url(#luhGold)"/><rect x="110.1" y="150.0" width="4.5" height="80.1" rx="2.25" fill="url(#luhGold)"/><rect x="119.4" y="152.6" width="4.5" height="74.8" rx="2.25" fill="url(#luhGold)"/><rect x="128.7" y="132.9" width="4.5" height="114.2" rx="2.25" fill="url(#luhGold)"/><rect x="138.0" y="149.5" width="4.5" height="81.0" rx="2.25" fill="url(#luhGold)"/><rect x="147.3" y="135.5" width="4.5" height="109.0" rx="2.25" fill="url(#luhGold)"/><rect x="156.6" y="126.6" width="4.5" height="126.7" rx="2.25" fill="url(#luhGold)"/><rect x="165.9" y="158.5" width="4.5" height="63.0" rx="2.25" fill="url(#luhGold)"/><rect x="175.2" y="124.9" width="4.5" height="130.3" rx="2.25" fill="url(#luhGold)"/><rect x="184.5" y="132.7" width="4.5" height="114.7" rx="2.25" fill="url(#luhGold)"/><rect x="193.8" y="146.3" width="4.5" height="87.4" rx="2.25" fill="url(#luhGold)"/><rect x="203.1" y="126.1" width="4.5" height="127.9" rx="2.25" fill="url(#luhGold)"/><rect x="212.4" y="147.6" width="4.5" height="84.8" rx="2.25" fill="url(#luhGold)"/><rect x="221.7" y="142.5" width="4.5" height="95.1" rx="2.25" fill="url(#luhGold)"/><rect x="231.0" y="138.8" width="4.5" height="102.3" rx="2.25" fill="url(#luhGold)"/><rect x="240.3" y="164.1" width="4.5" height="51.9" rx="2.25" fill="url(#luhGold)"/><rect x="249.6" y="149.8" width="4.5" height="80.4" rx="2.25" fill="url(#luhGold)"/><rect x="258.9" y="157.2" width="4.5" height="65.6" rx="2.25" fill="url(#luhGold)"/><rect x="268.2" y="167.7" width="4.5" height="44.6" rx="2.25" fill="url(#luhGold)"/><rect x="277.5" y="164.8" width="4.5" height="50.5" rx="2.25" fill="url(#luhGold)"/><rect x="286.8" y="172.8" width="4.5" height="34.5" rx="2.25" fill="url(#luhGold)"/><rect x="296.1" y="175.5" width="4.5" height="28.9" rx="2.25" fill="url(#luhGold)"/><rect x="305.4" y="178.0" width="4.5" height="24.0" rx="2.25" fill="url(#luhGold)"/>
+              </svg>
+            <ul class="luh-feature-releases" aria-label="Selected Luh Tyler releases">
+              <li><span>Florida Boy</span><span>2025</span></li>
+              <li><span>Destined For Greatness</span><span>June 2026</span></li>
+              <li><span>OTM$</span><span>December 2026</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -713,7 +855,7 @@
               <span class="tape-side">SIDE A</span>
               <span class="tape-theme">Florida Hustle &amp; Flagship</span>
             </div>
-            <h3>Kodak Black · Rick Ross &amp; Ace Hood</h3>
+            <h3>Kodak Black · Rick Ross</h3>
             <p>Opening energy built on confident delivery, lyrical honesty, and the Florida hustle.</p>
           </article>
 
@@ -968,7 +1110,7 @@
             <p>Every Florida World Muzik Tour issue opens with the VOY MAGAZINE survey, so readers nominate the voices and sounds they want covered next.</p>
           </article>
         </div>
-        <p class="tour-inline-link tour-register-link"><a class="gold-cta-btn" href="register.html">Save a Spot →</a></p>
+        <p class="tour-inline-link tour-register-link"><a class="gold-cta-btn" href="register.html">Save a Seat →</a></p>
 
       </div>
     </section>
@@ -1036,7 +1178,7 @@
         <div class="mixtape-grid">
           <article class="glass-card tape-card">
             <div class="tape-head"><span class="tape-side">SIDE A</span><span class="tape-theme">Florida Hustle &amp; Flagship</span></div>
-            <h3>Kodak Black · Rick Ross &amp; Ace Hood</h3>
+            <h3>Kodak Black · Rick Ross</h3>
             <p>Opening energy built on confident delivery, lyrical honesty, and the Florida hustle.</p>
           </article>
           <article class="glass-card tape-card">
@@ -1108,6 +1250,86 @@
       </div>
     </section>
   </main>
+
+  <main id="view-underground" class="tab-view" role="tabpanel" aria-labelledby="tab-underground" tabindex="-1" hidden>
+    <section id="underground-artists" class="underground-hero">
+      <div class="container">
+        <span class="section-kicker">VOY MAGAZINE · 1FMSTUDIO</span>
+        <h1 class="section-title">Underground Artists</h1>
+        <p class="section-lead">Discover Florida artists through the most-played tracks on their official SoundCloud profiles.</p>
+      </div>
+    </section>
+
+    <section id="underground-featured" class="section-block underground-section">
+      <div class="container">
+        <div class="glass-panel underground-feature">
+          <div>
+            <span class="section-kicker">FEATURED ARTIST · PALM BAY, FL</span>
+            <h2 class="section-title">Cochise</h2>
+            <p>Cochise, formerly known as Yung Cochise, started posting music on SoundCloud and built his sound across trap, cloud rap, and dancehall. His tracks include <em>Hatchback</em> and <em>Tell Em</em> with $not.</p>
+            <p>In our editorial view, his mix of genres makes him an exciting starting point for exploring Florida's underground sound.</p>
+            <p class="nominee-sources">Source: <a class="" href="https://en.wikipedia.org/wiki/Cochise_(rapper)" target="_blank" rel="noopener noreferrer">Wikipedia: Cochise <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+          </div>
+          <div class="soundcloud-track">
+              <span class="section-kicker">MOST PLAYED ON SOUNDCLOUD</span>
+              <p class="soundcloud-title"><a class="soundcloud-link" href="https://soundcloud.com/yungcochise/tell-em" target="_blank" rel="noopener noreferrer">Tell Em <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+              <p class="soundcloud-count">42,007,732 plays · checked December 28, 2026</p>
+              <p class="soundcloud-profile"><a class="" href="https://soundcloud.com/yungcochise" target="_blank" rel="noopener noreferrer">Official SoundCloud profile · Cochise <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="underground-more" class="section-block underground-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">KEEP LISTENING</span>
+          <h2 class="section-title">More Underground Florida Artists</h2>
+        </div>
+        <div class="underground-grid">
+          <article class="glass-card underground-card">
+            <span class="roots-tag">Orlando, FL</span>
+            <h3>Danny Towers</h3>
+            <p>In our view, Danny Towers brings a playful, easygoing flow to Orlando rap. His collaboration with Luh Tyler, <em>Florida Water</em>, is the most-played track on his SoundCloud.</p>
+            <div class="soundcloud-track">
+              <span class="section-kicker">MOST PLAYED ON SOUNDCLOUD</span>
+              <p class="soundcloud-title"><a class="soundcloud-link" href="https://soundcloud.com/dannytowers/danny-towers-dj-scheme-ski" target="_blank" rel="noopener noreferrer">Florida Water (feat. Luh Tyler) <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+              <p class="soundcloud-count">9,644,252 plays · checked December 28, 2026</p>
+              <p class="soundcloud-profile"><a class="" href="https://soundcloud.com/dannytowers" target="_blank" rel="noopener noreferrer">Official SoundCloud profile · Danny Towers <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            </div>
+          </article>
+          <article class="glass-card underground-card">
+            <span class="roots-tag">Florida</span>
+            <h3>BossMan Dlow</h3>
+            <p>BossMan Dlow rose through the Florida rap scene. We think his energetic delivery and memorable hooks capture the fun of Florida underground rap.</p>
+            <div class="soundcloud-track">
+              <span class="section-kicker">MOST PLAYED ON SOUNDCLOUD</span>
+              <p class="soundcloud-title"><a class="soundcloud-link" href="https://soundcloud.com/bossman-dlow/get-in-with-me" target="_blank" rel="noopener noreferrer">Get In With Me <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+              <p class="soundcloud-count">17,344,217 plays · checked December 28, 2026</p>
+              <p class="soundcloud-profile"><a class="" href="https://soundcloud.com/bossman-dlow" target="_blank" rel="noopener noreferrer">Official SoundCloud profile · BossMan Dlow <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a></p>
+            </div>
+          </article>
+        </div>
+        <p class="nominee-youtube-note">Play counts come from the public tracks on each artist's own SoundCloud profile and will change over time. All links open SoundCloud or YouTube in a new tab.</p>
+      </div>
+    </section>
+
+    <section id="hot-song-underground" class="section-block underground-section">
+      <div class="container">
+          <article class="glass-panel front-callout" id="hot-song-underground-card">
+            <span class="section-kicker">HOT SONG · DECEMBER 2026</span>
+            <h2 class="callout-title">Hotboii — Scars</h2>
+            <p>We picked <em>Scars</em> as this edition's Hot Song because it is Hotboii's newest single, released in December 2026, with its official video premiering on December 18. In our editorial view, it's a great introduction to the Orlando rapper's latest music.</p>
+            <div class="callout-links">
+              <a class="nominee-youtube-link" href="https://www.youtube.com/watch?v=yQxiaMbrPzs" target="_blank" rel="noopener noreferrer">Watch Scars on YouTube <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a>
+              <a class="nominee-youtube-link" href="https://soundcloud.com/itshotboii/scars" target="_blank" rel="noopener noreferrer">Listen to Scars on SoundCloud <span aria-hidden="true">↗</span><span class="nominee-sr"> (opens in a new tab)</span></a>
+            </div>
+          </article>
+          <p class="underground-back"><button type="button" class="ghost-btn" data-tab="voy" data-scroll="#nominees">See the full nominee slate in VOY MAGAZINE →</button></p>
+      </div>
+    </section>
+  </main>
+
 
     <!-- Shareable links -->
     <section id="share" class="section-block share-section" aria-labelledby="share-title">

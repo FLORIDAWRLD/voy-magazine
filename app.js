@@ -320,13 +320,14 @@
   const views = {
     voy: document.getElementById("view-voy"),
     tour: document.getElementById("view-tour"),
+    underground: document.getElementById("view-underground"),
   };
   const morphOverlay = document.getElementById("morphOverlay");
   const morphCanvas = document.getElementById("morphCanvas");
   const morphCaption = document.getElementById("morphCaption");
   const morphBar = document.getElementById("morphProgressBar");
   const tabAnnouncer = document.getElementById("tabAnnouncer");
-  const TAB_LABELS = { voy: "VOY MAGAZINE", tour: "FLORIDA WORLD MUZIK TOUR" };
+  const TAB_LABELS = { voy: "VOY MAGAZINE", tour: "FLORIDA WORLD MUZIK TOUR", underground: "UNDERGROUND ARTISTS" };
   const TOUR_HASHES = ["#florida-world-muzik-tour", "#tour", "#tour-mission", "#tour-documentary", "#tour-mixtape", "#tour-new-moon", "#tour-nil-fund"];
   let currentTab = "voy";
   let morphing = false;
@@ -338,6 +339,7 @@
     const el = document.getElementById(hash.slice(1));
     if (el && views.tour && views.tour.contains(el)) return "tour";
     if (el && views.voy && views.voy.contains(el)) return "voy";
+    if (el && views.underground && views.underground.contains(el)) return "underground";
     return null;
   }
 
@@ -359,6 +361,8 @@
     if (label) label.textContent = TAB_LABELS[tab] + " SECTIONS";
     document.title = tab === "tour"
       ? "FLORIDA WORLD MUZIK TOUR | VOY MAGAZINE — By 1FMStudio"
+      : tab === "underground"
+      ? "UNDERGROUND ARTISTS | VOY MAGAZINE — By 1FMStudio"
       : "VOY MAGAZINE — Voice of the Year (2026) | By 1FMStudio";
     window.dispatchEvent(new Event("resize"));
   }
@@ -451,7 +455,7 @@
     const finish = () => {
       applyTab(tab);
       if (updateHash !== false) {
-        const next = hash || (tab === "tour" ? "#florida-world-muzik-tour" : "#top");
+        const next = hash || (tab === "tour" ? "#florida-world-muzik-tour" : tab === "underground" ? "#underground-artists" : "#top");
         if (history.replaceState) history.replaceState(null, "", next);
       }
       scrollToHash(hash || "");
@@ -544,6 +548,9 @@
   const initialTab = tabForHash(location.hash);
   if (initialTab === "tour") {
     applyTab("tour");
+    window.setTimeout(() => scrollToHash(location.hash), 60);
+  } else if (initialTab === "underground") {
+    applyTab("underground");
     window.setTimeout(() => scrollToHash(location.hash), 60);
   } else {
     applyTab("voy");
